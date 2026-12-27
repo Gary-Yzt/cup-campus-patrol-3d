@@ -1,6 +1,8 @@
 # 多四足机器人校园巡检 · 项目总汇报
 
 > 数据结构课程大作业 · 中国石油大学（北京）三校区 · 3 台四足机器狗巡检 10 个点 · 纯本地运行网页演示
+>
+> 在线演示：https://gary-yzt.github.io/cup-campus-patrol-3d/ · 演示视频：https://github.com/Gary-Yzt/cup-campus-patrol-3d/releases/tag/v1.0
 
 ## 一、项目基于的资料
 
