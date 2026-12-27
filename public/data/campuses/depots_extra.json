@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "version": 1,
+  "generatedAt": "2026-10-29T07:51:23Z",
+  "purpose": "现有三校区各一个出发点不够用：北校园增加第二个出发点，供同校双犬分别出发",
+  "note": "不改 graph.json；出发点落在既有路网节点上，不新增节点"
+ },
+ "depots": [
+  {
+   "id": "D001",
+   "campus": "north",
+   "node": "D001",
+   "name": "北校园出发点（南门充电站）",
+   "source": "existing",
+   "order": 1
+  },
+  {
+   "id": "D002",
+   "campus": "north",
+   "node": "N168",
+   "name": "北校园二号出发点（图书馆北）",
+   "source": "manual",
+   "markedBy": "姐姐大人 2026-10-29 绿色标注",
+   "order": 2,
+   "mark": {
+    "center": [
+     -236.4,
+     -455.6
+    ],
+    "pixelBox": [
+     699,
+     260,
+     724,
+     287
+    ]
+   },
+   "snapFromMarkM": 13.1,
+   "note": "标注点在 P030→N168 这条南北向道路东侧约 6 m；取最近的 T 形路口 N168（度数 3），避开建筑门口"
+  },
+  {
+   "id": "D001",
+   "campus": "south",
+   "node": "D001",
+   "name": "南校园出发点",
+   "source": "existing",
+   "order": 1
+  },
+  {
+   "id": "D001",
+   "campus": "east",
+   "node": "D001",
+   "name": "东校园出发点",
+   "source": "existing",
+   "order": 1
+  }
+ ]
+}

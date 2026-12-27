@@ -1,0 +1,11982 @@
+{
+ "meta": {
+  "origin": [
+   40.214964,
+   116.244574
+  ],
+  "projection": "x=(lon-lon0)*cos(lat0)*111320, z=-(lat-lat0)*110540",
+  "source": "campus_building.geojson（官方校园数据，含 highway 道路要素）；局部米制投影；市政道路（primary/secondary）不纳入",
+  "snapshot": "2026-10-28T09:10:00Z",
+  "campuses": {
+   "north": {
+    "name": "北校园",
+    "alias": "北校区",
+    "bbox": {
+     "lat_min": 40.2157,
+     "lat_max": 40.2195,
+     "lon_min": 116.2387,
+     "lon_max": 116.2445
+    },
+    "desc": "中石路(亢山前路)以北、亢山路以西、府学路以南、燕平路以东"
+   },
+   "south": {
+    "name": "南校园",
+    "alias": "南校区",
+    "bbox": {
+     "lat_min": 40.213950792111454,
+     "lat_max": 40.215732952415415,
+     "lon_min": 116.23845685708393,
+     "lon_max": 116.24322117031663
+    },
+    "desc": "中石路(亢山前路)以南、亢山路以西、南环路以北、燕平路以东"
+   },
+   "east": {
+    "name": "东校园",
+    "alias": "东校区",
+    "bbox": {
+     "lat_min": 40.2125,
+     "lat_max": 40.2157,
+     "lon_min": 116.2448,
+     "lon_max": 116.2522
+    },
+    "desc": "亢山路以东、亢山前路以南、南环东路以北、龙水路以西（南环东路15号）"
+   }
+  },
+  "count": 92,
+  "roadStats": {
+   "total_m": 15939.8,
+   "count": 399,
+   "byCampusClass": {
+    "east|pedestrian": 3016.7,
+    "east|service": 2075.1,
+    "north|footway": 5.1,
+    "north|path": 179.0,
+    "north|pedestrian": 4247.8,
+    "north|service": 4319.2,
+    "south|pedestrian": 671.7,
+    "south|service": 1425.2
+   },
+   "skippedArterial": 35,
+   "skippedShort": 19,
+   "widthPolicy": {
+    "service": 6.0,
+    "pedestrian": 3.0,
+    "path": 1.8,
+    "footway": 1.5,
+    "living_street": 5.0,
+    "unclassified": 4.0,
+    "residential": 5.0
+   },
+   "algorithmRoadCount": 395,
+   "visualOnlyCount": 4,
+   "note": "宽度按等级给定；中石路北南段及 3 个短接头仅作视觉道路，不进入巡检图；渲染使用连续斜接条带"
+  }
+ },
+ "roads": [
+  {
+   "id": "R001",
+   "osm": "2",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     335.6,
+     -4.5
+    ],
+    [
+     336.7,
+     14.2
+    ]
+   ],
+   "length": 18.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R002",
+   "osm": "3",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     315.1,
+     -3.6
+    ],
+    [
+     316.1,
+     16.5
+    ]
+   ],
+   "length": 20.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R003",
+   "osm": "289",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     186.6,
+     29.3
+    ],
+    [
+     187.1,
+     48.9
+    ]
+   ],
+   "length": 19.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R004",
+   "osm": "293",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     312.4,
+     -59.5
+    ],
+    [
+     313.2,
+     -32.9
+    ]
+   ],
+   "length": 26.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R005",
+   "osm": "298",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     300.3,
+     174.5
+    ],
+    [
+     267.8,
+     175.6
+    ]
+   ],
+   "length": 32.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R006",
+   "osm": "305",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     193.1,
+     -54.7
+    ],
+    [
+     194.7,
+     -25.7
+    ]
+   ],
+   "length": 29.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R007",
+   "osm": "307",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     234.0,
+     35.2
+    ],
+    [
+     246.1,
+     34.9
+    ]
+   ],
+   "length": 12.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R008",
+   "osm": "316",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     299.6,
+     161.4
+    ],
+    [
+     267.5,
+     163.1
+    ]
+   ],
+   "length": 32.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R009",
+   "osm": "325",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     297.5,
+     119.3
+    ],
+    [
+     269.1,
+     120.2
+    ]
+   ],
+   "length": 28.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R010",
+   "osm": "327",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     246.1,
+     34.9
+    ],
+    [
+     246.7,
+     46.4
+    ]
+   ],
+   "length": 11.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R011",
+   "osm": "335",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     401.4,
+     39.9
+    ],
+    [
+     401.0,
+     29.2
+    ]
+   ],
+   "length": 10.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R012",
+   "osm": "381",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     174.5,
+     244.3
+    ],
+    [
+     174.3,
+     234.4
+    ]
+   ],
+   "length": 9.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R013",
+   "osm": "387",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     342.5,
+     102.2
+    ],
+    [
+     339.9,
+     42.5
+    ]
+   ],
+   "length": 59.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R014",
+   "osm": "391",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     344.9,
+     31.2
+    ],
+    [
+     345.4,
+     42.2
+    ]
+   ],
+   "length": 11.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R015",
+   "osm": "393",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     154.2,
+     85.4
+    ],
+    [
+     154.1,
+     81.7
+    ]
+   ],
+   "length": 3.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R016",
+   "osm": "395",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     379.9,
+     -62.3
+    ],
+    [
+     380.3,
+     -50.9
+    ],
+    [
+     380.9,
+     -33.9
+    ],
+    [
+     381.0,
+     -32.7
+    ]
+   ],
+   "length": 29.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R017",
+   "osm": "408",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     299.6,
+     161.4
+    ],
+    [
+     326.4,
+     160.0
+    ]
+   ],
+   "length": 26.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R018",
+   "osm": "413",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     380.9,
+     -33.9
+    ],
+    [
+     390.7,
+     -34.2
+    ]
+   ],
+   "length": 9.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R019",
+   "osm": "422",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     292.2,
+     -58.6
+    ],
+    [
+     291.3,
+     -68.4
+    ]
+   ],
+   "length": 9.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R020",
+   "osm": "425",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     344.4,
+     142.6
+    ],
+    [
+     385.1,
+     140.8
+    ],
+    [
+     422.1,
+     140.1
+    ]
+   ],
+   "length": 77.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R021",
+   "osm": "426",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     375.7,
+     -62.2
+    ],
+    [
+     374.4,
+     -73.9
+    ]
+   ],
+   "length": 11.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R022",
+   "osm": "433",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     164.0,
+     49.9
+    ],
+    [
+     164.3,
+     66.3
+    ],
+    [
+     164.7,
+     67.5
+    ],
+    [
+     165.4,
+     68.3
+    ],
+    [
+     165.9,
+     69.5
+    ],
+    [
+     166.4,
+     81.4
+    ],
+    [
+     165.9,
+     82.3
+    ],
+    [
+     163.0,
+     82.7
+    ],
+    [
+     156.3,
+     82.9
+    ],
+    [
+     155.4,
+     83.0
+    ],
+    [
+     154.7,
+     83.7
+    ],
+    [
+     154.3,
+     84.5
+    ],
+    [
+     154.2,
+     85.4
+    ],
+    [
+     154.2,
+     87.4
+    ],
+    [
+     154.2,
+     89.3
+    ],
+    [
+     154.4,
+     98.6
+    ]
+   ],
+   "length": 59.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R023",
+   "osm": "441",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     380.3,
+     -50.9
+    ],
+    [
+     392.4,
+     -51.4
+    ],
+    [
+     393.4,
+     -51.6
+    ],
+    [
+     394.2,
+     -52.1
+    ],
+    [
+     394.8,
+     -52.8
+    ],
+    [
+     394.6,
+     -63.0
+    ]
+   ],
+   "length": 25.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R024",
+   "osm": "443",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     204.7,
+     28.6
+    ],
+    [
+     205.6,
+     48.1
+    ]
+   ],
+   "length": 19.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R025",
+   "osm": "445",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     252.2,
+     -57.0
+    ],
+    [
+     252.7,
+     -45.9
+    ],
+    [
+     252.9,
+     -42.4
+    ]
+   ],
+   "length": 14.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R026",
+   "osm": "452",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     323.0,
+     -60.0
+    ],
+    [
+     325.8,
+     -4.1
+    ],
+    [
+     328.1,
+     43.0
+    ]
+   ],
+   "length": 103.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R027",
+   "osm": "456",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     220.3,
+     273.7
+    ],
+    [
+     219.9,
+     272.8
+    ],
+    [
+     219.7,
+     272.0
+    ],
+    [
+     220.4,
+     270.6
+    ],
+    [
+     220.9,
+     269.7
+    ],
+    [
+     221.2,
+     268.7
+    ],
+    [
+     221.4,
+     267.7
+    ],
+    [
+     221.4,
+     266.6
+    ],
+    [
+     221.2,
+     265.4
+    ],
+    [
+     220.8,
+     264.3
+    ],
+    [
+     220.2,
+     263.2
+    ],
+    [
+     219.5,
+     262.3
+    ],
+    [
+     218.7,
+     261.4
+    ],
+    [
+     217.7,
+     260.7
+    ],
+    [
+     216.5,
+     259.6
+    ],
+    [
+     215.5,
+     258.3
+    ],
+    [
+     214.8,
+     256.8
+    ],
+    [
+     214.2,
+     255.3
+    ],
+    [
+     214.0,
+     253.6
+    ],
+    [
+     214.0,
+     252.0
+    ],
+    [
+     214.8,
+     250.0
+    ],
+    [
+     215.8,
+     248.2
+    ],
+    [
+     217.2,
+     246.5
+    ],
+    [
+     218.7,
+     245.1
+    ],
+    [
+     221.1,
+     243.0
+    ],
+    [
+     223.4,
+     240.7
+    ],
+    [
+     223.6,
+     238.6
+    ],
+    [
+     223.5,
+     236.5
+    ],
+    [
+     223.0,
+     234.4
+    ],
+    [
+     222.2,
+     232.4
+    ],
+    [
+     221.1,
+     230.6
+    ],
+    [
+     218.9,
+     228.7
+    ],
+    [
+     217.1,
+     226.5
+    ],
+    [
+     215.6,
+     224.0
+    ],
+    [
+     215.5,
+     222.6
+    ],
+    [
+     215.6,
+     221.2
+    ],
+    [
+     215.9,
+     219.8
+    ],
+    [
+     216.4,
+     218.5
+    ],
+    [
+     217.1,
+     217.3
+    ]
+   ],
+   "length": 65.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R028",
+   "osm": "458",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     173.8,
+     -0.7
+    ],
+    [
+     164.7,
+     -0.4
+    ]
+   ],
+   "length": 9.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R029",
+   "osm": "459",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     232.7,
+     -0.0
+    ],
+    [
+     253.6,
+     -0.9
+    ],
+    [
+     315.1,
+     -3.6
+    ],
+    [
+     325.8,
+     -4.1
+    ],
+    [
+     335.6,
+     -4.5
+    ],
+    [
+     415.6,
+     -7.1
+    ]
+   ],
+   "length": 183.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R030",
+   "osm": "461",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     166.0,
+     206.2
+    ],
+    [
+     164.3,
+     167.9
+    ]
+   ],
+   "length": 38.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R031",
+   "osm": "464",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     264.7,
+     -32.0
+    ],
+    [
+     264.8,
+     -27.8
+    ]
+   ],
+   "length": 4.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R032",
+   "osm": "465",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     267.5,
+     163.9
+    ],
+    [
+     256.3,
+     164.3
+    ]
+   ],
+   "length": 11.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R033",
+   "osm": "468",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     296.7,
+     103.6
+    ],
+    [
+     297.5,
+     119.3
+    ],
+    [
+     299.0,
+     149.8
+    ],
+    [
+     300.3,
+     174.5
+    ],
+    [
+     301.0,
+     188.4
+    ]
+   ],
+   "length": 84.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R034",
+   "osm": "470",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     245.2,
+     -18.6
+    ],
+    [
+     240.5,
+     -18.3
+    ],
+    [
+     232.0,
+     -17.9
+    ]
+   ],
+   "length": 13.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R035",
+   "osm": "477",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     405.9,
+     -24.9
+    ],
+    [
+     414.9,
+     -25.3
+    ]
+   ],
+   "length": 9.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R036",
+   "osm": "480",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     230.6,
+     -56.1
+    ],
+    [
+     252.2,
+     -57.0
+    ],
+    [
+     263.8,
+     -57.5
+    ],
+    [
+     292.2,
+     -58.6
+    ],
+    [
+     312.4,
+     -59.5
+    ],
+    [
+     323.0,
+     -60.0
+    ],
+    [
+     326.3,
+     -60.1
+    ],
+    [
+     333.5,
+     -60.4
+    ],
+    [
+     375.7,
+     -62.2
+    ],
+    [
+     379.9,
+     -62.3
+    ],
+    [
+     394.6,
+     -63.0
+    ],
+    [
+     413.3,
+     -63.7
+    ]
+   ],
+   "length": 182.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R037",
+   "osm": "489",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     384.8,
+     133.7
+    ],
+    [
+     385.1,
+     140.8
+    ]
+   ],
+   "length": 7.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R038",
+   "osm": "496",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     165.7,
+     30.2
+    ],
+    [
+     186.6,
+     29.3
+    ],
+    [
+     195.9,
+     29.0
+    ],
+    [
+     204.7,
+     28.6
+    ]
+   ],
+   "length": 39.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R039",
+   "osm": "512",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     333.5,
+     -60.4
+    ],
+    [
+     335.1,
+     -33.1
+    ]
+   ],
+   "length": 27.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R040",
+   "osm": "515",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     166.0,
+     206.2
+    ],
+    [
+     108.8,
+     209.8
+    ]
+   ],
+   "length": 57.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R041",
+   "osm": "528",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     268.2,
+     102.8
+    ],
+    [
+     268.3,
+     104.4
+    ],
+    [
+     268.8,
+     114.0
+    ],
+    [
+     269.1,
+     120.2
+    ],
+    [
+     269.7,
+     132.6
+    ],
+    [
+     269.8,
+     134.8
+    ],
+    [
+     270.6,
+     151.0
+    ],
+    [
+     270.3,
+     152.4
+    ],
+    [
+     269.8,
+     153.8
+    ],
+    [
+     269.2,
+     155.0
+    ],
+    [
+     268.3,
+     156.6
+    ],
+    [
+     267.7,
+     158.3
+    ],
+    [
+     267.4,
+     160.0
+    ],
+    [
+     267.5,
+     163.1
+    ],
+    [
+     267.5,
+     163.9
+    ]
+   ],
+   "length": 61.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R042",
+   "osm": "530",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     252.7,
+     -45.9
+    ],
+    [
+     253.2,
+     -45.0
+    ],
+    [
+     254.2,
+     -44.6
+    ],
+    [
+     262.5,
+     -44.8
+    ],
+    [
+     263.4,
+     -44.7
+    ],
+    [
+     264.0,
+     -44.2
+    ],
+    [
+     264.7,
+     -32.0
+    ],
+    [
+     265.2,
+     -31.1
+    ],
+    [
+     266.2,
+     -30.8
+    ]
+   ],
+   "length": 26.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R043",
+   "osm": "533",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     109.1,
+     215.5
+    ],
+    [
+     99.1,
+     215.9
+    ]
+   ],
+   "length": 10.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R044",
+   "osm": "541",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     415.4,
+     -16.2
+    ],
+    [
+     407.0,
+     -15.9
+    ],
+    [
+     406.3,
+     -17.4
+    ],
+    [
+     404.6,
+     -17.8
+    ]
+   ],
+   "length": 11.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R045",
+   "osm": "547",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     71.0,
+     192.5
+    ],
+    [
+     68.3,
+     192.6
+    ]
+   ],
+   "length": 2.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R046",
+   "osm": "549",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     93.1,
+     151.1
+    ],
+    [
+     106.6,
+     150.6
+    ]
+   ],
+   "length": 13.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R047",
+   "osm": "566",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     298.2,
+     133.2
+    ],
+    [
+     312.3,
+     132.5
+    ]
+   ],
+   "length": 14.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R048",
+   "osm": "571",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     299.0,
+     149.8
+    ],
+    [
+     270.6,
+     151.0
+    ]
+   ],
+   "length": 28.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R049",
+   "osm": "573",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     120.7,
+     143.6
+    ],
+    [
+     106.4,
+     144.5
+    ]
+   ],
+   "length": 14.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R050",
+   "osm": "590",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     108.1,
+     190.9
+    ],
+    [
+     71.0,
+     192.5
+    ],
+    [
+     71.4,
+     202.0
+    ]
+   ],
+   "length": 46.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R051",
+   "osm": "594",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     264.3,
+     -43.8
+    ],
+    [
+     263.8,
+     -57.5
+    ]
+   ],
+   "length": 13.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R052",
+   "osm": "596",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     165.9,
+     248.5
+    ],
+    [
+     151.4,
+     248.5
+    ]
+   ],
+   "length": 14.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R053",
+   "osm": "598",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     147.3,
+     98.9
+    ],
+    [
+     147.8,
+     109.3
+    ],
+    [
+     148.0,
+     113.2
+    ]
+   ],
+   "length": 14.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R054",
+   "osm": "602",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     121.4,
+     173.2
+    ],
+    [
+     107.5,
+     173.9
+    ]
+   ],
+   "length": 14.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R055",
+   "osm": "607",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     229.9,
+     -75.7
+    ],
+    [
+     215.4,
+     -74.5
+    ],
+    [
+     204.7,
+     -73.6
+    ]
+   ],
+   "length": 25.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R056",
+   "osm": "609",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     233.8,
+     203.3
+    ],
+    [
+     236.8,
+     273.1
+    ]
+   ],
+   "length": 69.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R057",
+   "osm": "615",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     109.5,
+     226.4
+    ],
+    [
+     70.3,
+     228.0
+    ],
+    [
+     71.4,
+     243.0
+    ]
+   ],
+   "length": 54.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R058",
+   "osm": "617",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     268.6,
+     201.9
+    ],
+    [
+     233.8,
+     203.3
+    ],
+    [
+     216.6,
+     204.0
+    ],
+    [
+     199.3,
+     204.7
+    ],
+    [
+     184.1,
+     205.3
+    ],
+    [
+     166.0,
+     206.2
+    ]
+   ],
+   "length": 102.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R059",
+   "osm": "619",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     321.6,
+     105.5
+    ],
+    [
+     318.4,
+     109.5
+    ],
+    [
+     316.8,
+     112.1
+    ],
+    [
+     315.6,
+     114.7
+    ],
+    [
+     314.0,
+     118.7
+    ],
+    [
+     313.0,
+     121.6
+    ],
+    [
+     312.4,
+     126.1
+    ],
+    [
+     312.1,
+     130.7
+    ],
+    [
+     312.3,
+     132.5
+    ],
+    [
+     312.6,
+     135.4
+    ],
+    [
+     314.5,
+     141.2
+    ],
+    [
+     317.4,
+     146.1
+    ],
+    [
+     319.8,
+     150.0
+    ],
+    [
+     322.1,
+     153.8
+    ],
+    [
+     324.2,
+     156.7
+    ],
+    [
+     326.4,
+     160.0
+    ],
+    [
+     327.7,
+     162.8
+    ],
+    [
+     328.6,
+     167.6
+    ],
+    [
+     328.6,
+     169.9
+    ],
+    [
+     327.4,
+     173.6
+    ],
+    [
+     326.0,
+     176.3
+    ],
+    [
+     321.3,
+     181.3
+    ],
+    [
+     316.9,
+     184.5
+    ],
+    [
+     312.7,
+     186.6
+    ],
+    [
+     309.8,
+     187.6
+    ],
+    [
+     305.3,
+     188.0
+    ],
+    [
+     301.0,
+     188.4
+    ]
+   ],
+   "length": 106.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R060",
+   "osm": "622",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     266.5,
+     -30.8
+    ],
+    [
+     312.6,
+     -32.3
+    ]
+   ],
+   "length": 46.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R061",
+   "osm": "626",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     268.8,
+     114.0
+    ],
+    [
+     258.4,
+     114.8
+    ]
+   ],
+   "length": 10.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R062",
+   "osm": "628",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     246.4,
+     15.9
+    ],
+    [
+     233.3,
+     16.4
+    ]
+   ],
+   "length": 13.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R063",
+   "osm": "630",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     395.0,
+     -53.3
+    ],
+    [
+     395.3,
+     -45.5
+    ]
+   ],
+   "length": 7.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R064",
+   "osm": "632",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     268.3,
+     104.4
+    ],
+    [
+     296.7,
+     103.6
+    ],
+    [
+     342.5,
+     102.2
+    ]
+   ],
+   "length": 74.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R065",
+   "osm": "634",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     301.0,
+     188.4
+    ],
+    [
+     268.2,
+     189.4
+    ]
+   ],
+   "length": 32.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R066",
+   "osm": "638",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     342.5,
+     102.2
+    ],
+    [
+     343.6,
+     126.3
+    ],
+    [
+     344.4,
+     142.6
+    ],
+    [
+     347.1,
+     198.9
+    ]
+   ],
+   "length": 96.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R067",
+   "osm": "641",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     106.0,
+     52.3
+    ],
+    [
+     77.1,
+     53.6
+    ],
+    [
+     26.7,
+     56.0
+    ],
+    [
+     17.2,
+     56.4
+    ]
+   ],
+   "length": 88.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R068",
+   "osm": "645",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     298.2,
+     133.2
+    ],
+    [
+     269.8,
+     134.8
+    ]
+   ],
+   "length": 28.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R069",
+   "osm": "647",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     195.9,
+     27.6
+    ],
+    [
+     195.9,
+     29.0
+    ],
+    [
+     196.6,
+     48.5
+    ]
+   ],
+   "length": 20.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R070",
+   "osm": "650",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     424.9,
+     200.2
+    ],
+    [
+     423.9,
+     198.6
+    ],
+    [
+     423.2,
+     198.0
+    ],
+    [
+     422.4,
+     197.5
+    ],
+    [
+     421.5,
+     197.2
+    ],
+    [
+     420.5,
+     197.0
+    ],
+    [
+     419.6,
+     196.9
+    ],
+    [
+     347.1,
+     198.9
+    ],
+    [
+     334.8,
+     199.2
+    ],
+    [
+     268.6,
+     201.9
+    ]
+   ],
+   "length": 157.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R071",
+   "osm": "654",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     199.3,
+     204.7
+    ],
+    [
+     202.1,
+     274.4
+    ]
+   ],
+   "length": 69.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R072",
+   "osm": "664",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     26.7,
+     56.0
+    ],
+    [
+     26.9,
+     61.8
+    ]
+   ],
+   "length": 5.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R073",
+   "osm": "670",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     324.6,
+     -83.4
+    ],
+    [
+     326.3,
+     -60.1
+    ]
+   ],
+   "length": 23.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R074",
+   "osm": "673",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     172.8,
+     -24.8
+    ],
+    [
+     163.8,
+     -24.5
+    ]
+   ],
+   "length": 8.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R075",
+   "osm": "675",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     240.5,
+     -18.3
+    ],
+    [
+     240.9,
+     -14.0
+    ],
+    [
+     241.3,
+     -11.6
+    ],
+    [
+     241.7,
+     -10.4
+    ],
+    [
+     242.6,
+     -8.8
+    ],
+    [
+     243.9,
+     -7.3
+    ],
+    [
+     245.2,
+     -6.2
+    ],
+    [
+     246.4,
+     -5.4
+    ],
+    [
+     247.4,
+     -4.6
+    ],
+    [
+     248.7,
+     -3.8
+    ],
+    [
+     253.6,
+     -0.9
+    ]
+   ],
+   "length": 23.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R076",
+   "osm": "13117",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     355.0,
+     125.7
+    ],
+    [
+     343.6,
+     126.3
+    ]
+   ],
+   "length": 11.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R077",
+   "osm": "13282",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     173.8,
+     167.5
+    ],
+    [
+     164.3,
+     167.9
+    ]
+   ],
+   "length": 9.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R078",
+   "osm": "13283",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     267.5,
+     163.9
+    ],
+    [
+     267.8,
+     175.6
+    ],
+    [
+     268.2,
+     189.4
+    ],
+    [
+     268.6,
+     201.9
+    ]
+   ],
+   "length": 38.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R079",
+   "osm": "13912",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     162.3,
+     -53.9
+    ],
+    [
+     161.3,
+     -80.5
+    ]
+   ],
+   "length": 26.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R080",
+   "osm": "13025",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     215.9,
+     177.2
+    ],
+    [
+     216.6,
+     204.0
+    ]
+   ],
+   "length": 26.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R081",
+   "osm": "13026",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     215.7,
+     171.3
+    ],
+    [
+     215.9,
+     177.2
+    ]
+   ],
+   "length": 5.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R082",
+   "osm": "13027",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     217.0,
+     215.2
+    ],
+    [
+     216.6,
+     204.0
+    ]
+   ],
+   "length": 11.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R083",
+   "osm": "13281",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     256.3,
+     164.3
+    ],
+    [
+     249.8,
+     164.7
+    ],
+    [
+     247.2,
+     164.8
+    ],
+    [
+     243.8,
+     165.1
+    ],
+    [
+     242.3,
+     165.2
+    ],
+    [
+     240.7,
+     165.3
+    ],
+    [
+     215.6,
+     166.2
+    ]
+   ],
+   "length": 40.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R084",
+   "osm": "13284",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     215.6,
+     166.2
+    ],
+    [
+     215.7,
+     171.3
+    ]
+   ],
+   "length": 5.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R085",
+   "osm": "13285",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "east",
+   "width": 3.0,
+   "line": [
+    [
+     215.6,
+     166.2
+    ],
+    [
+     173.8,
+     167.5
+    ]
+   ],
+   "length": 41.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R086",
+   "osm": "339",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     212.2,
+     96.4
+    ],
+    [
+     209.7,
+     47.9
+    ]
+   ],
+   "length": 48.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R087",
+   "osm": "351",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     212.2,
+     96.4
+    ],
+    [
+     213.8,
+     137.6
+    ]
+   ],
+   "length": 41.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R088",
+   "osm": "410",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     230.6,
+     -56.1
+    ],
+    [
+     193.1,
+     -54.7
+    ],
+    [
+     162.3,
+     -53.9
+    ],
+    [
+     164.7,
+     -0.4
+    ],
+    [
+     165.5,
+     24.2
+    ],
+    [
+     165.7,
+     30.2
+    ],
+    [
+     166.4,
+     49.8
+    ]
+   ],
+   "length": 172.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R089",
+   "osm": "430",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     417.3,
+     39.3
+    ],
+    [
+     415.6,
+     -7.1
+    ],
+    [
+     415.4,
+     -16.2
+    ],
+    [
+     414.9,
+     -25.3
+    ],
+    [
+     413.5,
+     -62.9
+    ],
+    [
+     412.7,
+     -83.4
+    ]
+   ],
+   "length": 122.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R090",
+   "osm": "430",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     231.1,
+     -83.4
+    ],
+    [
+     230.6,
+     -82.6
+    ],
+    [
+     230.1,
+     -81.6
+    ],
+    [
+     229.7,
+     -80.5
+    ],
+    [
+     229.9,
+     -75.7
+    ],
+    [
+     232.0,
+     -17.9
+    ],
+    [
+     232.7,
+     -0.0
+    ],
+    [
+     233.3,
+     16.4
+    ],
+    [
+     234.0,
+     35.2
+    ],
+    [
+     234.4,
+     46.9
+    ]
+   ],
+   "length": 130.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R091",
+   "osm": "476",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     164.3,
+     167.9
+    ],
+    [
+     161.0,
+     98.4
+    ],
+    [
+     154.4,
+     98.6
+    ],
+    [
+     147.3,
+     98.9
+    ],
+    [
+     104.7,
+     100.3
+    ]
+   ],
+   "length": 125.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R092",
+   "osm": "490",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     424.9,
+     200.2
+    ],
+    [
+     422.1,
+     140.1
+    ],
+    [
+     421.8,
+     132.4
+    ],
+    [
+     417.3,
+     39.3
+    ],
+    [
+     413.5,
+     39.4
+    ],
+    [
+     401.4,
+     39.9
+    ],
+    [
+     345.4,
+     42.2
+    ],
+    [
+     339.9,
+     42.5
+    ],
+    [
+     328.1,
+     43.0
+    ],
+    [
+     246.7,
+     46.4
+    ],
+    [
+     234.4,
+     46.9
+    ],
+    [
+     209.7,
+     47.9
+    ],
+    [
+     205.6,
+     48.1
+    ],
+    [
+     196.6,
+     48.5
+    ],
+    [
+     187.1,
+     48.9
+    ],
+    [
+     166.4,
+     49.8
+    ],
+    [
+     164.0,
+     49.9
+    ],
+    [
+     106.0,
+     52.3
+    ],
+    [
+     102.8,
+     52.5
+    ],
+    [
+     104.7,
+     100.3
+    ],
+    [
+     106.4,
+     144.5
+    ],
+    [
+     106.6,
+     150.6
+    ],
+    [
+     107.5,
+     173.9
+    ],
+    [
+     108.1,
+     190.9
+    ],
+    [
+     108.8,
+     209.8
+    ]
+   ],
+   "length": 633.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R093",
+   "osm": "513",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     108.8,
+     209.8
+    ],
+    [
+     109.1,
+     215.5
+    ],
+    [
+     109.5,
+     226.4
+    ],
+    [
+     111.5,
+     273.6
+    ]
+   ],
+   "length": 63.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R094",
+   "osm": "555",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     161.0,
+     98.4
+    ],
+    [
+     263.4,
+     94.4
+    ],
+    [
+     264.9,
+     94.7
+    ],
+    [
+     266.2,
+     95.4
+    ],
+    [
+     267.2,
+     96.5
+    ],
+    [
+     267.8,
+     97.9
+    ],
+    [
+     268.2,
+     102.8
+    ]
+   ],
+   "length": 113.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R095",
+   "osm": "597",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     202.5,
+     274.4
+    ],
+    [
+     214.8,
+     273.9
+    ],
+    [
+     220.3,
+     273.7
+    ],
+    [
+     225.2,
+     273.5
+    ],
+    [
+     236.8,
+     273.1
+    ],
+    [
+     240.3,
+     273.0
+    ],
+    [
+     426.0,
+     266.1
+    ],
+    [
+     424.9,
+     200.2
+    ]
+   ],
+   "length": 289.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R096",
+   "osm": "618",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     421.8,
+     132.4
+    ],
+    [
+     650.3,
+     121.3
+    ]
+   ],
+   "length": 228.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R097",
+   "osm": "660",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     426.0,
+     266.1
+    ],
+    [
+     518.4,
+     262.9
+    ]
+   ],
+   "length": 92.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R098",
+   "osm": "12693",
+   "name": "",
+   "class": "service",
+   "campus": "east",
+   "width": 6.0,
+   "line": [
+    [
+     174.9,
+     274.4
+    ],
+    [
+     174.5,
+     262.0
+    ]
+   ],
+   "length": 12.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R099",
+   "osm": "12199",
+   "name": "",
+   "class": "footway",
+   "campus": "north",
+   "width": 1.5,
+   "line": [
+    [
+     -332.1,
+     -472.0
+    ],
+    [
+     -336.5,
+     -469.5
+    ]
+   ],
+   "length": 5.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "footway",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R100",
+   "osm": "485",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -348.9,
+     -424.8
+    ],
+    [
+     -351.0,
+     -429.1
+    ],
+    [
+     -352.6,
+     -433.2
+    ],
+    [
+     -355.0,
+     -439.7
+    ],
+    [
+     -355.3,
+     -440.6
+    ],
+    [
+     -357.2,
+     -448.0
+    ],
+    [
+     -358.7,
+     -456.8
+    ]
+   ],
+   "length": 33.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R101",
+   "osm": "648",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -116.5,
+     -430.9
+    ],
+    [
+     -113.8,
+     -429.5
+    ],
+    [
+     -94.0,
+     -429.7
+    ],
+    [
+     -91.7,
+     -431.4
+    ]
+   ],
+   "length": 25.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R102",
+   "osm": "12715",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -349.5,
+     -447.3
+    ],
+    [
+     -347.3,
+     -456.0
+    ]
+   ],
+   "length": 8.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R103",
+   "osm": "12716",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -336.0,
+     -455.6
+    ],
+    [
+     -344.2,
+     -457.9
+    ]
+   ],
+   "length": 8.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R104",
+   "osm": "12717",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -357.6,
+     -463.7
+    ],
+    [
+     -349.3,
+     -459.1
+    ]
+   ],
+   "length": 9.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R105",
+   "osm": "12914",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -112.0,
+     -419.8
+    ],
+    [
+     -96.4,
+     -419.8
+    ]
+   ],
+   "length": 15.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R106",
+   "osm": "12915",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -113.5,
+     -410.7
+    ],
+    [
+     -94.8,
+     -410.8
+    ]
+   ],
+   "length": 18.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R107",
+   "osm": "12916",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -94.0,
+     -429.7
+    ],
+    [
+     -94.9,
+     -427.8
+    ],
+    [
+     -95.5,
+     -426.3
+    ],
+    [
+     -95.9,
+     -424.2
+    ],
+    [
+     -96.3,
+     -421.5
+    ],
+    [
+     -96.4,
+     -419.8
+    ],
+    [
+     -96.4,
+     -418.2
+    ],
+    [
+     -96.3,
+     -415.0
+    ],
+    [
+     -95.7,
+     -412.6
+    ],
+    [
+     -94.8,
+     -410.8
+    ],
+    [
+     -92.7,
+     -407.8
+    ]
+   ],
+   "length": 23.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R108",
+   "osm": "12917",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -113.8,
+     -429.5
+    ],
+    [
+     -113.4,
+     -427.3
+    ],
+    [
+     -112.9,
+     -425.3
+    ],
+    [
+     -112.2,
+     -421.5
+    ],
+    [
+     -112.0,
+     -419.8
+    ],
+    [
+     -111.8,
+     -418.5
+    ],
+    [
+     -111.7,
+     -415.9
+    ],
+    [
+     -113.2,
+     -411.1
+    ],
+    [
+     -115.0,
+     -408.2
+    ]
+   ],
+   "length": 22.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R109",
+   "osm": "13274",
+   "name": "",
+   "class": "path",
+   "campus": "north",
+   "width": 1.8,
+   "line": [
+    [
+     -339.2,
+     -416.0
+    ],
+    [
+     -348.9,
+     -424.8
+    ]
+   ],
+   "length": 13.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "path",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R110",
+   "osm": "286",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -183.2,
+     -364.1
+    ],
+    [
+     -194.3,
+     -418.4
+    ]
+   ],
+   "length": 55.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R111",
+   "osm": "296",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -352.5,
+     -123.8
+    ],
+    [
+     -355.4,
+     -123.7
+    ]
+   ],
+   "length": 2.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R112",
+   "osm": "297",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -200.9,
+     -331.0
+    ],
+    [
+     -204.5,
+     -329.2
+    ],
+    [
+     -206.7,
+     -326.8
+    ],
+    [
+     -207.5,
+     -323.5
+    ],
+    [
+     -206.9,
+     -319.5
+    ],
+    [
+     -205.6,
+     -316.8
+    ],
+    [
+     -203.8,
+     -315.3
+    ],
+    [
+     -200.0,
+     -314.6
+    ],
+    [
+     -197.0,
+     -315.0
+    ],
+    [
+     -193.4,
+     -314.7
+    ],
+    [
+     -190.8,
+     -313.6
+    ],
+    [
+     -189.4,
+     -312.0
+    ],
+    [
+     -188.8,
+     -309.7
+    ],
+    [
+     -188.8,
+     -308.3
+    ],
+    [
+     -188.8,
+     -305.7
+    ],
+    [
+     -188.9,
+     -302.9
+    ],
+    [
+     -189.5,
+     -296.7
+    ]
+   ],
+   "length": 51.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R113",
+   "osm": "304",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -418.8,
+     -279.4
+    ],
+    [
+     -378.3,
+     -279.5
+    ]
+   ],
+   "length": 40.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R114",
+   "osm": "315",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -398.9,
+     -458.4
+    ],
+    [
+     -396.9,
+     -454.4
+    ],
+    [
+     -395.5,
+     -450.7
+    ],
+    [
+     -393.5,
+     -445.1
+    ],
+    [
+     -393.5,
+     -415.2
+    ],
+    [
+     -390.3,
+     -409.8
+    ]
+   ],
+   "length": 50.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R115",
+   "osm": "317",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -197.3,
+     -288.8
+    ],
+    [
+     -231.2,
+     -256.4
+    ],
+    [
+     -231.1,
+     -243.6
+    ],
+    [
+     -231.0,
+     -210.1
+    ],
+    [
+     -231.0,
+     -199.4
+    ],
+    [
+     -230.9,
+     -164.1
+    ]
+   ],
+   "length": 139.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R116",
+   "osm": "318",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -143.2,
+     -502.5
+    ],
+    [
+     -153.3,
+     -501.5
+    ]
+   ],
+   "length": 10.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R117",
+   "osm": "321",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -219.7,
+     -118.5
+    ],
+    [
+     -219.7,
+     -140.5
+    ]
+   ],
+   "length": 21.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R118",
+   "osm": "323",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -468.6,
+     -439.7
+    ],
+    [
+     -464.8,
+     -439.7
+    ]
+   ],
+   "length": 3.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R119",
+   "osm": "329",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -486.1,
+     -375.6
+    ],
+    [
+     -488.1,
+     -422.7
+    ]
+   ],
+   "length": 47.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R120",
+   "osm": "330",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -403.1,
+     -470.3
+    ],
+    [
+     -402.9,
+     -466.6
+    ],
+    [
+     -400.6,
+     -461.7
+    ]
+   ],
+   "length": 9.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R121",
+   "osm": "332",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -339.2,
+     -416.0
+    ],
+    [
+     -339.1,
+     -398.1
+    ]
+   ],
+   "length": 17.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R122",
+   "osm": "336",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -242.4,
+     -467.3
+    ],
+    [
+     -206.5,
+     -503.4
+    ]
+   ],
+   "length": 51.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R123",
+   "osm": "337",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -392.7,
+     -233.6
+    ],
+    [
+     -383.6,
+     -239.0
+    ]
+   ],
+   "length": 10.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R124",
+   "osm": "338",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -370.7,
+     -420.0
+    ],
+    [
+     -370.0,
+     -422.2
+    ],
+    [
+     -369.7,
+     -423.1
+    ],
+    [
+     -368.8,
+     -424.1
+    ],
+    [
+     -367.4,
+     -425.1
+    ],
+    [
+     -365.2,
+     -426.1
+    ]
+   ],
+   "length": 8.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R125",
+   "osm": "340",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -76.2,
+     -149.9
+    ],
+    [
+     -70.4,
+     -149.9
+    ]
+   ],
+   "length": 5.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R126",
+   "osm": "344",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -434.2,
+     -502.5
+    ],
+    [
+     -434.1,
+     -493.8
+    ]
+   ],
+   "length": 8.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R127",
+   "osm": "348",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -190.5,
+     -212.6
+    ],
+    [
+     -190.5,
+     -207.7
+    ]
+   ],
+   "length": 4.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R128",
+   "osm": "359",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -382.7,
+     -502.7
+    ],
+    [
+     -381.8,
+     -459.2
+    ]
+   ],
+   "length": 43.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R129",
+   "osm": "360",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -150.0,
+     -463.8
+    ],
+    [
+     -138.8,
+     -452.9
+    ]
+   ],
+   "length": 15.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R130",
+   "osm": "361",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -219.7,
+     -140.5
+    ],
+    [
+     -219.7,
+     -164.0
+    ]
+   ],
+   "length": 23.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R131",
+   "osm": "363",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -286.3,
+     -114.0
+    ],
+    [
+     -301.1,
+     -114.0
+    ],
+    [
+     -310.5,
+     -114.0
+    ]
+   ],
+   "length": 24.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R132",
+   "osm": "366",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -181.0,
+     -244.8
+    ],
+    [
+     -181.0,
+     -249.4
+    ]
+   ],
+   "length": 4.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R133",
+   "osm": "367",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -301.3,
+     -118.5
+    ],
+    [
+     -301.4,
+     -135.1
+    ],
+    [
+     -301.4,
+     -164.2
+    ]
+   ],
+   "length": 45.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R134",
+   "osm": "369",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -50.9,
+     -415.6
+    ],
+    [
+     -60.8,
+     -419.6
+    ]
+   ],
+   "length": 10.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R135",
+   "osm": "371",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -124.2,
+     -417.0
+    ],
+    [
+     -126.1,
+     -415.0
+    ]
+   ],
+   "length": 2.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R136",
+   "osm": "373",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -292.3,
+     -270.6
+    ],
+    [
+     -283.8,
+     -270.6
+    ],
+    [
+     -253.7,
+     -270.6
+    ],
+    [
+     -243.6,
+     -270.7
+    ]
+   ],
+   "length": 48.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R137",
+   "osm": "374",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -32.5,
+     -261.7
+    ],
+    [
+     -41.9,
+     -261.7
+    ],
+    [
+     -44.8,
+     -261.7
+    ]
+   ],
+   "length": 12.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R138",
+   "osm": "378",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -168.4,
+     -87.7
+    ],
+    [
+     -168.6,
+     -96.7
+    ]
+   ],
+   "length": 9.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R139",
+   "osm": "380",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -418.6,
+     -264.3
+    ],
+    [
+     -414.6,
+     -261.0
+    ],
+    [
+     -409.0,
+     -256.3
+    ],
+    [
+     -404.6,
+     -251.7
+    ],
+    [
+     -402.7,
+     -249.2
+    ],
+    [
+     -392.7,
+     -233.6
+    ],
+    [
+     -383.0,
+     -216.9
+    ],
+    [
+     -379.8,
+     -216.9
+    ]
+   ],
+   "length": 63.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R140",
+   "osm": "388",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -71.8,
+     -341.2
+    ],
+    [
+     -64.7,
+     -341.2
+    ]
+   ],
+   "length": 7.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R141",
+   "osm": "394",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -194.3,
+     -418.4
+    ],
+    [
+     -167.8,
+     -392.1
+    ],
+    [
+     -155.6,
+     -380.0
+    ],
+    [
+     -139.5,
+     -364.0
+    ]
+   ],
+   "length": 77.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R142",
+   "osm": "399",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -82.6,
+     -277.2
+    ],
+    [
+     -82.6,
+     -273.1
+    ]
+   ],
+   "length": 4.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R143",
+   "osm": "400",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -281.3,
+     -109.7
+    ],
+    [
+     -282.2,
+     -111.7
+    ],
+    [
+     -283.3,
+     -112.9
+    ],
+    [
+     -284.3,
+     -113.7
+    ],
+    [
+     -286.3,
+     -114.0
+    ]
+   ],
+   "length": 7.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R144",
+   "osm": "411",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -152.3,
+     -121.2
+    ],
+    [
+     -157.9,
+     -121.1
+    ]
+   ],
+   "length": 5.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R145",
+   "osm": "419",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -219.7,
+     -118.5
+    ],
+    [
+     -219.8,
+     -114.0
+    ]
+   ],
+   "length": 4.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R146",
+   "osm": "428",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -403.1,
+     -470.3
+    ],
+    [
+     -402.8,
+     -492.2
+    ],
+    [
+     -402.6,
+     -500.4
+    ]
+   ],
+   "length": 30.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R147",
+   "osm": "429",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -207.7,
+     -232.7
+    ],
+    [
+     -213.2,
+     -232.7
+    ]
+   ],
+   "length": 5.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R148",
+   "osm": "432",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -329.5,
+     -340.2
+    ],
+    [
+     -337.4,
+     -331.1
+    ],
+    [
+     -338.7,
+     -328.4
+    ],
+    [
+     -338.7,
+     -325.7
+    ],
+    [
+     -338.2,
+     -322.3
+    ],
+    [
+     -338.2,
+     -319.7
+    ],
+    [
+     -339.5,
+     -317.2
+    ],
+    [
+     -341.8,
+     -315.5
+    ],
+    [
+     -345.1,
+     -314.1
+    ],
+    [
+     -349.5,
+     -313.8
+    ],
+    [
+     -353.9,
+     -312.6
+    ],
+    [
+     -356.9,
+     -311.2
+    ],
+    [
+     -360.4,
+     -309.2
+    ]
+   ],
+   "length": 49.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R149",
+   "osm": "436",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -310.5,
+     -114.0
+    ],
+    [
+     -310.6,
+     -135.1
+    ]
+   ],
+   "length": 21.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R150",
+   "osm": "437",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -427.4,
+     -409.8
+    ],
+    [
+     -427.4,
+     -406.9
+    ]
+   ],
+   "length": 2.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R151",
+   "osm": "446",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -316.1,
+     -396.6
+    ],
+    [
+     -339.0,
+     -396.6
+    ]
+   ],
+   "length": 22.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R152",
+   "osm": "450",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -185.0,
+     -228.0
+    ],
+    [
+     -185.0,
+     -236.4
+    ]
+   ],
+   "length": 8.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R153",
+   "osm": "454",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -344.4,
+     -164.4
+    ],
+    [
+     -344.3,
+     -173.2
+    ]
+   ],
+   "length": 8.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R154",
+   "osm": "455",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -378.3,
+     -279.5
+    ],
+    [
+     -336.4,
+     -279.5
+    ]
+   ],
+   "length": 41.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R155",
+   "osm": "457",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -348.5,
+     -113.9
+    ],
+    [
+     -351.2,
+     -114.6
+    ],
+    [
+     -352.4,
+     -116.3
+    ],
+    [
+     -352.5,
+     -123.8
+    ],
+    [
+     -352.5,
+     -132.4
+    ],
+    [
+     -351.9,
+     -134.3
+    ],
+    [
+     -349.8,
+     -135.1
+    ],
+    [
+     -346.8,
+     -135.2
+    ],
+    [
+     -339.3,
+     -135.2
+    ],
+    [
+     -310.6,
+     -135.1
+    ]
+   ],
+   "length": 64.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R156",
+   "osm": "475",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -310.6,
+     -135.1
+    ],
+    [
+     -310.7,
+     -164.3
+    ]
+   ],
+   "length": 29.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R157",
+   "osm": "494",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -79.6,
+     -229.6
+    ],
+    [
+     -79.9,
+     -250.1
+    ]
+   ],
+   "length": 20.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R158",
+   "osm": "500",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -50.0,
+     -432.6
+    ],
+    [
+     -47.9,
+     -420.8
+    ],
+    [
+     -50.9,
+     -415.6
+    ]
+   ],
+   "length": 18.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R159",
+   "osm": "506",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -402.7,
+     -249.2
+    ],
+    [
+     -366.9,
+     -293.7
+    ]
+   ],
+   "length": 57.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R160",
+   "osm": "509",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -370.7,
+     -420.0
+    ],
+    [
+     -370.7,
+     -398.7
+    ],
+    [
+     -370.7,
+     -375.8
+    ]
+   ],
+   "length": 44.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R161",
+   "osm": "526",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -188.8,
+     -503.4
+    ],
+    [
+     -175.3,
+     -489.7
+    ]
+   ],
+   "length": 19.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R162",
+   "osm": "529",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -167.8,
+     -392.1
+    ],
+    [
+     -160.1,
+     -399.6
+    ]
+   ],
+   "length": 10.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R163",
+   "osm": "534",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -349.7,
+     -218.5
+    ],
+    [
+     -346.6,
+     -217.0
+    ]
+   ],
+   "length": 3.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R164",
+   "osm": "535",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -390.3,
+     -409.8
+    ],
+    [
+     -427.4,
+     -409.8
+    ]
+   ],
+   "length": 37.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R165",
+   "osm": "536",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -346.6,
+     -217.0
+    ],
+    [
+     -333.0,
+     -217.0
+    ],
+    [
+     -330.8,
+     -218.1
+    ],
+    [
+     -329.6,
+     -220.2
+    ],
+    [
+     -328.9,
+     -223.0
+    ],
+    [
+     -328.8,
+     -238.1
+    ],
+    [
+     -330.1,
+     -239.9
+    ],
+    [
+     -332.1,
+     -240.9
+    ],
+    [
+     -333.7,
+     -240.7
+    ],
+    [
+     -335.4,
+     -239.7
+    ],
+    [
+     -350.6,
+     -224.1
+    ],
+    [
+     -351.0,
+     -222.4
+    ],
+    [
+     -350.8,
+     -220.1
+    ],
+    [
+     -349.7,
+     -218.5
+    ]
+   ],
+   "length": 72.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R166",
+   "osm": "538",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -230.8,
+     -140.5
+    ],
+    [
+     -219.7,
+     -140.5
+    ]
+   ],
+   "length": 11.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R167",
+   "osm": "539",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -339.0,
+     -396.6
+    ],
+    [
+     -343.9,
+     -395.0
+    ]
+   ],
+   "length": 5.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R168",
+   "osm": "543",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -470.2,
+     -297.1
+    ],
+    [
+     -470.2,
+     -300.4
+    ]
+   ],
+   "length": 3.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R169",
+   "osm": "545",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -185.0,
+     -212.6
+    ],
+    [
+     -185.0,
+     -228.0
+    ]
+   ],
+   "length": 15.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R170",
+   "osm": "550",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -423.9,
+     -326.9
+    ],
+    [
+     -407.6,
+     -326.9
+    ],
+    [
+     -393.3,
+     -326.8
+    ],
+    [
+     -373.2,
+     -326.8
+    ]
+   ],
+   "length": 50.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R171",
+   "osm": "556",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -159.8,
+     -403.1
+    ],
+    [
+     -158.0,
+     -401.5
+    ],
+    [
+     -133.8,
+     -426.1
+    ]
+   ],
+   "length": 36.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R172",
+   "osm": "558",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -370.7,
+     -398.7
+    ],
+    [
+     -366.0,
+     -398.7
+    ]
+   ],
+   "length": 4.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R173",
+   "osm": "559",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -242.4,
+     -443.6
+    ],
+    [
+     -205.6,
+     -406.8
+    ]
+   ],
+   "length": 52.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R174",
+   "osm": "560",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -51.7,
+     -272.8
+    ],
+    [
+     -51.7,
+     -270.2
+    ]
+   ],
+   "length": 2.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R175",
+   "osm": "570",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -281.3,
+     -109.7
+    ],
+    [
+     -281.4,
+     -90.7
+    ]
+   ],
+   "length": 19.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R176",
+   "osm": "572",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -220.9,
+     -390.7
+    ],
+    [
+     -205.6,
+     -406.8
+    ],
+    [
+     -173.3,
+     -439.9
+    ],
+    [
+     -154.7,
+     -459.0
+    ],
+    [
+     -150.0,
+     -463.8
+    ]
+   ],
+   "length": 101.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R177",
+   "osm": "577",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -265.5,
+     -84.7
+    ],
+    [
+     -265.5,
+     -79.7
+    ]
+   ],
+   "length": 5.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R178",
+   "osm": "578",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -214.9,
+     -341.5
+    ],
+    [
+     -206.3,
+     -332.5
+    ],
+    [
+     -203.9,
+     -331.2
+    ],
+    [
+     -200.9,
+     -331.0
+    ],
+    [
+     -196.6,
+     -333.0
+    ],
+    [
+     -191.8,
+     -335.8
+    ],
+    [
+     -187.5,
+     -338.7
+    ],
+    [
+     -182.4,
+     -344.2
+    ]
+   ],
+   "length": 41.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R179",
+   "osm": "580",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -338.7,
+     -325.7
+    ],
+    [
+     -341.0,
+     -330.5
+    ],
+    [
+     -343.9,
+     -334.4
+    ],
+    [
+     -348.9,
+     -339.4
+    ],
+    [
+     -355.0,
+     -344.5
+    ],
+    [
+     -360.4,
+     -348.2
+    ]
+   ],
+   "length": 31.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R180",
+   "osm": "583",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -231.0,
+     -199.4
+    ],
+    [
+     -223.8,
+     -199.4
+    ]
+   ],
+   "length": 7.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R181",
+   "osm": "585",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -70.7,
+     -215.2
+    ],
+    [
+     -70.7,
+     -198.6
+    ]
+   ],
+   "length": 16.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R182",
+   "osm": "588",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -124.2,
+     -417.0
+    ],
+    [
+     -133.8,
+     -426.1
+    ]
+   ],
+   "length": 13.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R183",
+   "osm": "599",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -230.6,
+     -114.0
+    ],
+    [
+     -219.8,
+     -114.0
+    ],
+    [
+     -204.5,
+     -114.0
+    ],
+    [
+     -199.3,
+     -114.0
+    ],
+    [
+     -184.0,
+     -114.0
+    ]
+   ],
+   "length": 46.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R184",
+   "osm": "605",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -83.9,
+     -422.0
+    ],
+    [
+     -73.9,
+     -421.8
+    ]
+   ],
+   "length": 10.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R185",
+   "osm": "610",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -219.7,
+     -140.5
+    ],
+    [
+     -178.7,
+     -140.4
+    ],
+    [
+     -176.4,
+     -140.1
+    ],
+    [
+     -175.2,
+     -138.5
+    ],
+    [
+     -175.0,
+     -135.7
+    ],
+    [
+     -175.4,
+     -119.6
+    ],
+    [
+     -176.0,
+     -117.2
+    ],
+    [
+     -176.8,
+     -116.2
+    ],
+    [
+     -178.3,
+     -115.5
+    ],
+    [
+     -180.0,
+     -114.7
+    ],
+    [
+     -184.0,
+     -114.0
+    ]
+   ],
+   "length": 75.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R186",
+   "osm": "611",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -242.9,
+     -340.3
+    ],
+    [
+     -219.6,
+     -365.0
+    ],
+    [
+     -219.3,
+     -366.7
+    ],
+    [
+     -219.8,
+     -368.3
+    ],
+    [
+     -220.9,
+     -369.3
+    ],
+    [
+     -264.4,
+     -411.8
+    ]
+   ],
+   "length": 99.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R187",
+   "osm": "613",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -108.8,
+     -489.7
+    ],
+    [
+     -108.7,
+     -480.9
+    ]
+   ],
+   "length": 8.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R188",
+   "osm": "614",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -162.6,
+     -476.4
+    ],
+    [
+     -171.0,
+     -484.9
+    ],
+    [
+     -175.3,
+     -489.7
+    ]
+   ],
+   "length": 18.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R189",
+   "osm": "627",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -139.6,
+     -176.7
+    ],
+    [
+     -119.6,
+     -154.8
+    ],
+    [
+     -115.9,
+     -152.3
+    ],
+    [
+     -113.6,
+     -150.5
+    ],
+    [
+     -108.3,
+     -149.9
+    ],
+    [
+     -76.2,
+     -149.9
+    ]
+   ],
+   "length": 74.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R190",
+   "osm": "629",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -286.4,
+     -85.6
+    ],
+    [
+     -284.3,
+     -86.9
+    ],
+    [
+     -282.8,
+     -88.5
+    ],
+    [
+     -281.4,
+     -90.7
+    ]
+   ],
+   "length": 7.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R191",
+   "osm": "651",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -339.5,
+     -467.2
+    ],
+    [
+     -336.5,
+     -469.5
+    ]
+   ],
+   "length": 3.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R192",
+   "osm": "655",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -249.1,
+     -110.6
+    ],
+    [
+     -248.7,
+     -112.1
+    ],
+    [
+     -248.1,
+     -113.0
+    ],
+    [
+     -247.4,
+     -113.6
+    ],
+    [
+     -246.0,
+     -114.0
+    ]
+   ],
+   "length": 5.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R193",
+   "osm": "656",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -339.3,
+     -135.2
+    ],
+    [
+     -339.3,
+     -139.0
+    ]
+   ],
+   "length": 3.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R194",
+   "osm": "658",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -183.2,
+     -364.1
+    ],
+    [
+     -139.5,
+     -364.0
+    ],
+    [
+     -134.7,
+     -364.0
+    ],
+    [
+     -71.8,
+     -364.8
+    ]
+   ],
+   "length": 111.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R195",
+   "osm": "663",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -316.1,
+     -396.6
+    ],
+    [
+     -323.8,
+     -403.4
+    ],
+    [
+     -339.2,
+     -416.0
+    ]
+   ],
+   "length": 30.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R196",
+   "osm": "12195",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -173.3,
+     -439.9
+    ],
+    [
+     -178.9,
+     -445.1
+    ]
+   ],
+   "length": 7.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R197",
+   "osm": "12691",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -446.9,
+     -375.7
+    ],
+    [
+     -446.8,
+     -370.7
+    ]
+   ],
+   "length": 4.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R198",
+   "osm": "12692",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -483.4,
+     -375.6
+    ],
+    [
+     -483.4,
+     -370.7
+    ]
+   ],
+   "length": 4.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R199",
+   "osm": "12714",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -355.3,
+     -440.6
+    ],
+    [
+     -367.6,
+     -440.5
+    ],
+    [
+     -368.5,
+     -440.3
+    ],
+    [
+     -369.6,
+     -439.0
+    ],
+    [
+     -369.9,
+     -438.0
+    ],
+    [
+     -369.9,
+     -436.7
+    ],
+    [
+     -369.7,
+     -423.1
+    ]
+   ],
+   "length": 30.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R200",
+   "osm": "12811",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -279.7,
+     -413.4
+    ],
+    [
+     -302.3,
+     -388.8
+    ],
+    [
+     -322.0,
+     -367.2
+    ],
+    [
+     -322.2,
+     -365.6
+    ],
+    [
+     -321.6,
+     -364.5
+    ],
+    [
+     -319.7,
+     -362.8
+    ],
+    [
+     -294.6,
+     -339.5
+    ]
+   ],
+   "length": 102.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R201",
+   "osm": "12831",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -348.9,
+     -424.8
+    ],
+    [
+     -365.2,
+     -426.1
+    ]
+   ],
+   "length": 16.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R202",
+   "osm": "12852",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -393.3,
+     -338.7
+    ],
+    [
+     -393.3,
+     -326.8
+    ]
+   ],
+   "length": 11.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R203",
+   "osm": "12854",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -394.3,
+     -339.7
+    ],
+    [
+     -407.7,
+     -339.7
+    ]
+   ],
+   "length": 13.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R204",
+   "osm": "12882",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -294.6,
+     -339.5
+    ],
+    [
+     -288.8,
+     -345.6
+    ],
+    [
+     -287.9,
+     -347.6
+    ],
+    [
+     -287.2,
+     -349.9
+    ],
+    [
+     -287.0,
+     -354.5
+    ],
+    [
+     -287.1,
+     -358.7
+    ],
+    [
+     -287.1,
+     -365.3
+    ],
+    [
+     -287.6,
+     -370.6
+    ],
+    [
+     -288.1,
+     -373.2
+    ],
+    [
+     -289.5,
+     -376.8
+    ],
+    [
+     -292.7,
+     -380.7
+    ],
+    [
+     -302.3,
+     -388.8
+    ]
+   ],
+   "length": 57.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R205",
+   "osm": "12883",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -294.6,
+     -339.5
+    ],
+    [
+     -293.5,
+     -336.3
+    ],
+    [
+     -291.1,
+     -331.2
+    ],
+    [
+     -287.7,
+     -327.8
+    ],
+    [
+     -283.9,
+     -324.8
+    ],
+    [
+     -278.7,
+     -323.0
+    ],
+    [
+     -273.6,
+     -321.5
+    ],
+    [
+     -269.2,
+     -321.2
+    ],
+    [
+     -263.5,
+     -322.1
+    ],
+    [
+     -256.7,
+     -325.4
+    ],
+    [
+     -252.2,
+     -328.1
+    ],
+    [
+     -248.0,
+     -332.1
+    ],
+    [
+     -247.0,
+     -336.2
+    ],
+    [
+     -245.6,
+     -338.6
+    ],
+    [
+     -242.9,
+     -340.3
+    ]
+   ],
+   "length": 68.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R206",
+   "osm": "12896",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -310.5,
+     -114.0
+    ],
+    [
+     -326.4,
+     -113.9
+    ],
+    [
+     -330.7,
+     -113.9
+    ],
+    [
+     -348.5,
+     -113.9
+    ]
+   ],
+   "length": 38.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R207",
+   "osm": "12897",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -310.6,
+     -135.1
+    ],
+    [
+     -301.4,
+     -135.1
+    ]
+   ],
+   "length": 9.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R208",
+   "osm": "12898",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -379.8,
+     -164.4
+    ],
+    [
+     -379.4,
+     -82.1
+    ],
+    [
+     -286.4,
+     -85.6
+    ]
+   ],
+   "length": 175.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R209",
+   "osm": "12899",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -152.1,
+     -87.7
+    ],
+    [
+     -168.4,
+     -87.7
+    ],
+    [
+     -246.0,
+     -87.5
+    ]
+   ],
+   "length": 93.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R210",
+   "osm": "12900",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -246.0,
+     -87.5
+    ],
+    [
+     -247.7,
+     -88.1
+    ],
+    [
+     -248.7,
+     -89.7
+    ],
+    [
+     -249.1,
+     -91.5
+    ],
+    [
+     -249.1,
+     -110.6
+    ]
+   ],
+   "length": 24.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R211",
+   "osm": "12901",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -246.0,
+     -87.5
+    ],
+    [
+     -247.8,
+     -87.5
+    ],
+    [
+     -249.5,
+     -87.2
+    ],
+    [
+     -250.9,
+     -86.8
+    ],
+    [
+     -252.3,
+     -86.2
+    ],
+    [
+     -286.4,
+     -85.6
+    ]
+   ],
+   "length": 40.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R212",
+   "osm": "12904",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -253.7,
+     -270.6
+    ],
+    [
+     -253.6,
+     -255.7
+    ]
+   ],
+   "length": 15.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R213",
+   "osm": "12905",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -283.8,
+     -270.6
+    ],
+    [
+     -283.6,
+     -255.6
+    ]
+   ],
+   "length": 15.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R214",
+   "osm": "12907",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -131.7,
+     -248.6
+    ],
+    [
+     -135.8,
+     -244.1
+    ]
+   ],
+   "length": 6.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R215",
+   "osm": "12910",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -132.8,
+     -200.4
+    ],
+    [
+     -136.3,
+     -204.5
+    ]
+   ],
+   "length": 5.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R216",
+   "osm": "12911",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -124.9,
+     -191.1
+    ],
+    [
+     -130.8,
+     -198.1
+    ]
+   ],
+   "length": 9.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R217",
+   "osm": "12913",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -138.8,
+     -452.9
+    ],
+    [
+     -116.5,
+     -430.9
+    ]
+   ],
+   "length": 31.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R218",
+   "osm": "12920",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -144.7,
+     -496.8
+    ],
+    [
+     -145.6,
+     -495.0
+    ],
+    [
+     -147.2,
+     -492.5
+    ],
+    [
+     -162.6,
+     -476.4
+    ]
+   ],
+   "length": 27.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R219",
+   "osm": "12921",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -119.8,
+     -332.6
+    ],
+    [
+     -71.8,
+     -332.5
+    ]
+   ],
+   "length": 48.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R220",
+   "osm": "12923",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -59.8,
+     -229.6
+    ],
+    [
+     -59.7,
+     -231.1
+    ],
+    [
+     -59.7,
+     -233.3
+    ],
+    [
+     -58.8,
+     -234.8
+    ],
+    [
+     -57.9,
+     -235.6
+    ],
+    [
+     -56.6,
+     -236.6
+    ],
+    [
+     -55.1,
+     -237.1
+    ],
+    [
+     -54.0,
+     -237.7
+    ],
+    [
+     -51.7,
+     -239.3
+    ],
+    [
+     -48.5,
+     -244.0
+    ],
+    [
+     -47.1,
+     -244.6
+    ],
+    [
+     -44.7,
+     -244.7
+    ],
+    [
+     -43.2,
+     -244.5
+    ],
+    [
+     -42.1,
+     -244.5
+    ],
+    [
+     -41.2,
+     -244.9
+    ],
+    [
+     -40.3,
+     -245.6
+    ],
+    [
+     -39.4,
+     -246.8
+    ],
+    [
+     -38.8,
+     -247.9
+    ],
+    [
+     -36.7,
+     -248.5
+    ],
+    [
+     -34.6,
+     -248.6
+    ],
+    [
+     -32.3,
+     -248.1
+    ]
+   ],
+   "length": 37.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R221",
+   "osm": "12926",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -230.9,
+     -164.1
+    ],
+    [
+     -230.8,
+     -140.5
+    ],
+    [
+     -230.7,
+     -118.5
+    ]
+   ],
+   "length": 45.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R222",
+   "osm": "12928",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -246.0,
+     -114.0
+    ],
+    [
+     -230.6,
+     -114.0
+    ]
+   ],
+   "length": 15.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R223",
+   "osm": "12986",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -402.6,
+     -500.4
+    ],
+    [
+     -402.8,
+     -503.4
+    ]
+   ],
+   "length": 3.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R224",
+   "osm": "12987",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -400.6,
+     -461.7
+    ],
+    [
+     -398.9,
+     -458.4
+    ]
+   ],
+   "length": 3.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R225",
+   "osm": "13016",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -113.9,
+     -407.0
+    ],
+    [
+     -117.5,
+     -403.4
+    ]
+   ],
+   "length": 5.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R226",
+   "osm": "13066",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -395.5,
+     -450.7
+    ],
+    [
+     -468.6,
+     -451.6
+    ]
+   ],
+   "length": 73.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R227",
+   "osm": "13110",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -271.9,
+     -420.0
+    ],
+    [
+     -271.9,
+     -410.4
+    ]
+   ],
+   "length": 9.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R228",
+   "osm": "13111",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -272.0,
+     -435.4
+    ],
+    [
+     -271.9,
+     -426.2
+    ]
+   ],
+   "length": 9.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R229",
+   "osm": "13266",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -285.0,
+     -236.6
+    ],
+    [
+     -304.3,
+     -257.2
+    ]
+   ],
+   "length": 28.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R230",
+   "osm": "13268",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -257.2,
+     -186.5
+    ],
+    [
+     -230.9,
+     -164.1
+    ]
+   ],
+   "length": 34.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R231",
+   "osm": "13269",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -277.0,
+     -187.8
+    ],
+    [
+     -301.4,
+     -164.2
+    ]
+   ],
+   "length": 33.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R232",
+   "osm": "13270",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -233.6,
+     -259.0
+    ],
+    [
+     -251.6,
+     -237.1
+    ]
+   ],
+   "length": 28.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R233",
+   "osm": "13275",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -286.3,
+     -114.0
+    ],
+    [
+     -279.0,
+     -114.0
+    ]
+   ],
+   "length": 7.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R234",
+   "osm": "13276",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -251.7,
+     -114.0
+    ],
+    [
+     -246.0,
+     -114.0
+    ]
+   ],
+   "length": 5.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R235",
+   "osm": "13277",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -265.5,
+     -87.3
+    ],
+    [
+     -265.5,
+     -84.7
+    ]
+   ],
+   "length": 2.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R236",
+   "osm": "13901",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -366.9,
+     -293.7
+    ],
+    [
+     -363.8,
+     -296.6
+    ],
+    [
+     -360.4,
+     -297.4
+    ]
+   ],
+   "length": 7.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R237",
+   "osm": "13902",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -457.6,
+     -501.2
+    ],
+    [
+     -457.7,
+     -479.1
+    ],
+    [
+     -458.6,
+     -468.3
+    ],
+    [
+     -400.6,
+     -461.7
+    ]
+   ],
+   "length": 91.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R238",
+   "osm": "13920",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -115.9,
+     -152.3
+    ],
+    [
+     -116.1,
+     -129.3
+    ]
+   ],
+   "length": 23.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R239",
+   "osm": "23137",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -186.8,
+     -163.8
+    ],
+    [
+     -186.8,
+     -157.7
+    ]
+   ],
+   "length": 6.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R240",
+   "osm": "23138",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -204.5,
+     -114.0
+    ],
+    [
+     -204.5,
+     -109.7
+    ]
+   ],
+   "length": 4.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R241",
+   "osm": "23139",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -326.4,
+     -113.9
+    ],
+    [
+     -326.4,
+     -109.3
+    ]
+   ],
+   "length": 4.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R242",
+   "osm": "302",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -265.5,
+     -114.0
+    ],
+    [
+     -251.7,
+     -114.0
+    ]
+   ],
+   "length": 13.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R243",
+   "osm": "364",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -268.4,
+     -299.3
+    ],
+    [
+     -269.2,
+     -321.2
+    ],
+    [
+     -269.5,
+     -328.2
+    ]
+   ],
+   "length": 28.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R244",
+   "osm": "372",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -130.8,
+     -198.1
+    ],
+    [
+     -132.8,
+     -200.4
+    ]
+   ],
+   "length": 3.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R245",
+   "osm": "384",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -260.0,
+     -189.0
+    ],
+    [
+     -260.0,
+     -164.1
+    ]
+   ],
+   "length": 24.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R246",
+   "osm": "401",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -271.9,
+     -426.2
+    ],
+    [
+     -271.9,
+     -420.0
+    ]
+   ],
+   "length": 6.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R247",
+   "osm": "423",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -275.0,
+     -189.8
+    ],
+    [
+     -277.0,
+     -187.8
+    ]
+   ],
+   "length": 2.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R248",
+   "osm": "448",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -279.0,
+     -114.0
+    ],
+    [
+     -265.5,
+     -114.0
+    ]
+   ],
+   "length": 13.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R249",
+   "osm": "462",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -257.5,
+     -435.4
+    ],
+    [
+     -257.9,
+     -503.4
+    ]
+   ],
+   "length": 68.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R250",
+   "osm": "479",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -275.1,
+     -164.2
+    ],
+    [
+     -275.0,
+     -189.8
+    ],
+    [
+     -274.8,
+     -225.8
+    ],
+    [
+     -283.3,
+     -234.9
+    ]
+   ],
+   "length": 74.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R251",
+   "osm": "508",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -265.5,
+     -114.0
+    ],
+    [
+     -265.6,
+     -161.8
+    ]
+   ],
+   "length": 47.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R252",
+   "osm": "531",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -253.3,
+     -235.0
+    ],
+    [
+     -260.0,
+     -226.5
+    ],
+    [
+     -260.0,
+     -189.0
+    ],
+    [
+     -257.2,
+     -186.5
+    ]
+   ],
+   "length": 52.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R253",
+   "osm": "551",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -289.0,
+     -435.4
+    ],
+    [
+     -289.7,
+     -503.4
+    ]
+   ],
+   "length": 68.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R254",
+   "osm": "659",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -265.5,
+     -114.0
+    ],
+    [
+     -265.5,
+     -87.3
+    ]
+   ],
+   "length": 26.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R255",
+   "osm": "12909",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -129.3,
+     -251.2
+    ],
+    [
+     -131.7,
+     -248.6
+    ]
+   ],
+   "length": 3.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R256",
+   "osm": "13001",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -112.1,
+     -390.1
+    ],
+    [
+     -114.5,
+     -392.5
+    ]
+   ],
+   "length": 3.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R257",
+   "osm": "13267",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -251.6,
+     -237.1
+    ],
+    [
+     -253.3,
+     -235.0
+    ]
+   ],
+   "length": 2.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R258",
+   "osm": "13271",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -253.6,
+     -255.7
+    ],
+    [
+     -253.3,
+     -235.0
+    ]
+   ],
+   "length": 20.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R259",
+   "osm": "13272",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "north",
+   "width": 3.0,
+   "line": [
+    [
+     -283.6,
+     -255.6
+    ],
+    [
+     -283.3,
+     -234.9
+    ]
+   ],
+   "length": 20.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R260",
+   "osm": "290",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -193.7,
+     -364.1
+    ],
+    [
+     -183.2,
+     -364.1
+    ]
+   ],
+   "length": 10.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R261",
+   "osm": "292",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -98.2,
+     -229.4
+    ],
+    [
+     -97.1,
+     -228.5
+    ],
+    [
+     -96.6,
+     -227.8
+    ],
+    [
+     -96.1,
+     -226.2
+    ],
+    [
+     -95.7,
+     -224.4
+    ],
+    [
+     -95.7,
+     -223.3
+    ],
+    [
+     -95.7,
+     -222.4
+    ],
+    [
+     -95.7,
+     -221.5
+    ],
+    [
+     -95.8,
+     -220.6
+    ],
+    [
+     -96.1,
+     -218.9
+    ],
+    [
+     -96.3,
+     -217.7
+    ],
+    [
+     -96.9,
+     -216.6
+    ],
+    [
+     -97.6,
+     -215.8
+    ],
+    [
+     -98.2,
+     -215.3
+    ]
+   ],
+   "length": 15.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R262",
+   "osm": "299",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -323.8,
+     -403.4
+    ],
+    [
+     -323.8,
+     -417.4
+    ],
+    [
+     -323.0,
+     -421.0
+    ],
+    [
+     -320.9,
+     -423.9
+    ],
+    [
+     -317.8,
+     -426.7
+    ],
+    [
+     -314.9,
+     -427.7
+    ],
+    [
+     -304.8,
+     -427.5
+    ]
+   ],
+   "length": 38.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R263",
+   "osm": "309",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -63.9,
+     -277.2
+    ],
+    [
+     -63.9,
+     -272.8
+    ],
+    [
+     -51.7,
+     -272.8
+    ],
+    [
+     -32.6,
+     -272.8
+    ]
+   ],
+   "length": 35.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R264",
+   "osm": "310",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -310.0,
+     -323.1
+    ],
+    [
+     -289.1,
+     -304.7
+    ],
+    [
+     -285.8,
+     -302.7
+    ],
+    [
+     -282.6,
+     -301.1
+    ],
+    [
+     -279.9,
+     -300.3
+    ],
+    [
+     -272.4,
+     -299.2
+    ],
+    [
+     -268.4,
+     -299.3
+    ],
+    [
+     -263.0,
+     -299.5
+    ],
+    [
+     -255.4,
+     -300.7
+    ]
+   ],
+   "length": 62.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R265",
+   "osm": "312",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -153.1,
+     -163.5
+    ],
+    [
+     -155.3,
+     -161.4
+    ]
+   ],
+   "length": 3.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R266",
+   "osm": "313",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -304.8,
+     -435.4
+    ],
+    [
+     -272.0,
+     -435.4
+    ],
+    [
+     -242.4,
+     -435.4
+    ],
+    [
+     -242.1,
+     -412.4
+    ],
+    [
+     -220.9,
+     -390.7
+    ],
+    [
+     -193.7,
+     -364.1
+    ]
+   ],
+   "length": 153.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R267",
+   "osm": "319",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -142.2,
+     -94.0
+    ],
+    [
+     -144.4,
+     -93.5
+    ],
+    [
+     -145.8,
+     -91.2
+    ],
+    [
+     -149.0,
+     -89.0
+    ],
+    [
+     -152.1,
+     -87.7
+    ]
+   ],
+   "length": 12.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R268",
+   "osm": "326",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -486.1,
+     -375.6
+    ],
+    [
+     -483.4,
+     -375.6
+    ],
+    [
+     -468.6,
+     -375.6
+    ]
+   ],
+   "length": 17.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R269",
+   "osm": "328",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -418.1,
+     -503.4
+    ],
+    [
+     -434.2,
+     -502.5
+    ],
+    [
+     -443.8,
+     -501.9
+    ],
+    [
+     -457.6,
+     -501.2
+    ]
+   ],
+   "length": 39.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R270",
+   "osm": "343",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -307.8,
+     -253.3
+    ],
+    [
+     -336.4,
+     -279.5
+    ],
+    [
+     -344.3,
+     -286.6
+    ],
+    [
+     -352.4,
+     -294.1
+    ]
+   ],
+   "length": 60.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R271",
+   "osm": "345",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -307.8,
+     -253.3
+    ],
+    [
+     -312.7,
+     -247.6
+    ]
+   ],
+   "length": 7.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R272",
+   "osm": "349",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -77.2,
+     -455.7
+    ],
+    [
+     -66.1,
+     -467.1
+    ]
+   ],
+   "length": 15.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R273",
+   "osm": "354",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -282.6,
+     -301.1
+    ],
+    [
+     -283.3,
+     -283.4
+    ],
+    [
+     -292.3,
+     -270.6
+    ],
+    [
+     -304.3,
+     -257.2
+    ],
+    [
+     -307.8,
+     -253.3
+    ]
+   ],
+   "length": 56.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R274",
+   "osm": "356",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -103.4,
+     -396.9
+    ],
+    [
+     -113.9,
+     -407.0
+    ],
+    [
+     -115.0,
+     -408.2
+    ],
+    [
+     -124.2,
+     -417.0
+    ],
+    [
+     -124.7,
+     -419.4
+    ],
+    [
+     -124.6,
+     -421.6
+    ],
+    [
+     -123.2,
+     -424.0
+    ],
+    [
+     -116.5,
+     -430.9
+    ],
+    [
+     -109.1,
+     -438.5
+    ]
+   ],
+   "length": 56.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R275",
+   "osm": "358",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -143.3,
+     -503.4
+    ],
+    [
+     -143.2,
+     -502.5
+    ],
+    [
+     -143.5,
+     -500.5
+    ],
+    [
+     -144.3,
+     -497.6
+    ],
+    [
+     -144.7,
+     -496.8
+    ]
+   ],
+   "length": 6.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R276",
+   "osm": "370",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -468.6,
+     -380.5
+    ],
+    [
+     -468.6,
+     -439.7
+    ],
+    [
+     -468.6,
+     -451.6
+    ],
+    [
+     -468.6,
+     -455.9
+    ]
+   ],
+   "length": 75.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R277",
+   "osm": "375",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -470.2,
+     -297.1
+    ],
+    [
+     -424.0,
+     -297.3
+    ],
+    [
+     -418.9,
+     -297.3
+    ],
+    [
+     -382.2,
+     -297.4
+    ]
+   ],
+   "length": 88.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R278",
+   "osm": "379",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -154.7,
+     -459.0
+    ],
+    [
+     -176.1,
+     -480.1
+    ],
+    [
+     -199.0,
+     -458.0
+    ],
+    [
+     -200.6,
+     -457.3
+    ],
+    [
+     -202.9,
+     -457.0
+    ],
+    [
+     -220.9,
+     -463.0
+    ]
+   ],
+   "length": 84.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R279",
+   "osm": "392",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -166.3,
+     -239.5
+    ],
+    [
+     -138.3,
+     -266.8
+    ]
+   ],
+   "length": 39.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R280",
+   "osm": "396",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -32.5,
+     -261.7
+    ],
+    [
+     -41.9,
+     -261.7
+    ]
+   ],
+   "length": 9.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R281",
+   "osm": "414",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -304.6,
+     -503.4
+    ],
+    [
+     -304.7,
+     -477.7
+    ],
+    [
+     -304.8,
+     -435.4
+    ],
+    [
+     -304.8,
+     -427.5
+    ],
+    [
+     -304.9,
+     -410.1
+    ],
+    [
+     -349.7,
+     -358.1
+    ]
+   ],
+   "length": 162.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R282",
+   "osm": "416",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -155.6,
+     -380.0
+    ],
+    [
+     -149.1,
+     -386.2
+    ]
+   ],
+   "length": 9.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R283",
+   "osm": "417",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -34.0,
+     -403.8
+    ],
+    [
+     -71.8,
+     -364.8
+    ],
+    [
+     -71.9,
+     -360.8
+    ],
+    [
+     -71.8,
+     -341.2
+    ],
+    [
+     -71.8,
+     -332.5
+    ],
+    [
+     -71.6,
+     -286.4
+    ],
+    [
+     -71.4,
+     -277.2
+    ],
+    [
+     -63.9,
+     -277.2
+    ]
+   ],
+   "length": 149.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R284",
+   "osm": "434",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -468.6,
+     -380.5
+    ],
+    [
+     -468.6,
+     -375.6
+    ]
+   ],
+   "length": 4.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R285",
+   "osm": "442",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -255.4,
+     -300.7
+    ],
+    [
+     -254.5,
+     -283.1
+    ],
+    [
+     -243.6,
+     -270.7
+    ],
+    [
+     -233.6,
+     -259.0
+    ],
+    [
+     -231.2,
+     -256.4
+    ],
+    [
+     -197.3,
+     -288.8
+    ],
+    [
+     -189.5,
+     -296.7
+    ],
+    [
+     -179.1,
+     -307.2
+    ],
+    [
+     -175.5,
+     -303.2
+    ],
+    [
+     -138.3,
+     -266.8
+    ],
+    [
+     -98.2,
+     -229.4
+    ],
+    [
+     -97.1,
+     -228.5
+    ],
+    [
+     -96.6,
+     -227.8
+    ],
+    [
+     -96.1,
+     -226.2
+    ],
+    [
+     -95.7,
+     -224.4
+    ],
+    [
+     -95.7,
+     -223.3
+    ],
+    [
+     -95.7,
+     -222.4
+    ],
+    [
+     -95.7,
+     -221.5
+    ],
+    [
+     -95.8,
+     -220.6
+    ],
+    [
+     -96.1,
+     -218.9
+    ],
+    [
+     -96.3,
+     -217.7
+    ],
+    [
+     -96.9,
+     -216.6
+    ],
+    [
+     -97.6,
+     -215.8
+    ],
+    [
+     -98.2,
+     -215.3
+    ],
+    [
+     -102.7,
+     -211.7
+    ],
+    [
+     -124.9,
+     -191.1
+    ],
+    [
+     -136.4,
+     -179.8
+    ]
+   ],
+   "length": 305.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R286",
+   "osm": "449",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -71.4,
+     -277.2
+    ],
+    [
+     -82.6,
+     -277.2
+    ],
+    [
+     -98.7,
+     -277.2
+    ],
+    [
+     -101.1,
+     -277.5
+    ],
+    [
+     -103.5,
+     -279.1
+    ],
+    [
+     -111.9,
+     -287.6
+    ],
+    [
+     -133.4,
+     -309.9
+    ],
+    [
+     -134.8,
+     -319.4
+    ],
+    [
+     -147.9,
+     -332.6
+    ],
+    [
+     -181.8,
+     -332.8
+    ]
+   ],
+   "length": 137.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R287",
+   "osm": "451",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -153.1,
+     -163.5
+    ],
+    [
+     -139.6,
+     -176.7
+    ],
+    [
+     -136.4,
+     -179.8
+    ],
+    [
+     -124.9,
+     -191.1
+    ],
+    [
+     -102.7,
+     -211.7
+    ]
+   ],
+   "length": 69.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R288",
+   "osm": "453",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -229.7,
+     -325.8
+    ],
+    [
+     -242.9,
+     -340.3
+    ]
+   ],
+   "length": 19.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R289",
+   "osm": "460",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -382.2,
+     -297.4
+    ],
+    [
+     -360.4,
+     -297.4
+    ]
+   ],
+   "length": 21.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R290",
+   "osm": "469",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -183.2,
+     -364.1
+    ],
+    [
+     -182.4,
+     -344.2
+    ],
+    [
+     -181.8,
+     -332.8
+    ],
+    [
+     -179.1,
+     -307.2
+    ]
+   ],
+   "length": 57.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R291",
+   "osm": "481",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -349.7,
+     -358.1
+    ],
+    [
+     -360.3,
+     -366.6
+    ]
+   ],
+   "length": 13.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R292",
+   "osm": "483",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -418.9,
+     -297.3
+    ],
+    [
+     -418.8,
+     -279.4
+    ],
+    [
+     -418.6,
+     -264.3
+    ]
+   ],
+   "length": 33.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R293",
+   "osm": "487",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -30.1,
+     -106.9
+    ],
+    [
+     -31.0,
+     -102.5
+    ],
+    [
+     -32.6,
+     -99.7
+    ],
+    [
+     -35.5,
+     -98.5
+    ],
+    [
+     -39.4,
+     -97.4
+    ],
+    [
+     -142.2,
+     -94.0
+    ]
+   ],
+   "length": 117.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R294",
+   "osm": "502",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -230.7,
+     -118.5
+    ],
+    [
+     -230.6,
+     -114.0
+    ]
+   ],
+   "length": 4.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R295",
+   "osm": "511",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -301.3,
+     -118.5
+    ],
+    [
+     -301.1,
+     -114.0
+    ]
+   ],
+   "length": 4.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R296",
+   "osm": "520",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -360.4,
+     -297.4
+    ],
+    [
+     -360.4,
+     -309.2
+    ],
+    [
+     -360.4,
+     -348.2
+    ],
+    [
+     -360.3,
+     -366.6
+    ]
+   ],
+   "length": 69.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R297",
+   "osm": "524",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -379.8,
+     -164.4
+    ],
+    [
+     -344.4,
+     -164.4
+    ],
+    [
+     -310.7,
+     -164.3
+    ],
+    [
+     -277.0,
+     -164.2
+    ],
+    [
+     -275.1,
+     -164.2
+    ],
+    [
+     -265.6,
+     -164.1
+    ],
+    [
+     -260.0,
+     -164.1
+    ],
+    [
+     -258.1,
+     -164.1
+    ],
+    [
+     -233.4,
+     -164.1
+    ]
+   ],
+   "length": 146.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R298",
+   "osm": "527",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -229.7,
+     -325.8
+    ],
+    [
+     -197.3,
+     -288.8
+    ]
+   ],
+   "length": 49.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R299",
+   "osm": "532",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -310.0,
+     -323.1
+    ],
+    [
+     -344.3,
+     -286.6
+    ]
+   ],
+   "length": 50.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R300",
+   "osm": "540",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -257.5,
+     -435.4
+    ],
+    [
+     -257.5,
+     -428.4
+    ],
+    [
+     -257.8,
+     -424.9
+    ],
+    [
+     -258.9,
+     -421.7
+    ],
+    [
+     -260.8,
+     -418.4
+    ],
+    [
+     -262.5,
+     -416.1
+    ],
+    [
+     -264.6,
+     -413.6
+    ]
+   ],
+   "length": 23.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R301",
+   "osm": "542",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -99.6,
+     -400.8
+    ],
+    [
+     -92.7,
+     -407.8
+    ],
+    [
+     -84.4,
+     -416.2
+    ],
+    [
+     -83.5,
+     -419.0
+    ],
+    [
+     -83.9,
+     -422.0
+    ],
+    [
+     -85.2,
+     -424.9
+    ],
+    [
+     -91.7,
+     -431.4
+    ],
+    [
+     -96.3,
+     -436.0
+    ],
+    [
+     -99.5,
+     -439.2
+    ]
+   ],
+   "length": 51.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R302",
+   "osm": "548",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -99.6,
+     -400.8
+    ],
+    [
+     -103.4,
+     -396.9
+    ],
+    [
+     -110.9,
+     -388.9
+    ],
+    [
+     -134.7,
+     -364.0
+    ]
+   ],
+   "length": 50.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R303",
+   "osm": "553",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -242.4,
+     -435.4
+    ],
+    [
+     -242.4,
+     -443.6
+    ],
+    [
+     -242.4,
+     -467.3
+    ],
+    [
+     -241.8,
+     -503.4
+    ]
+   ],
+   "length": 68.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R304",
+   "osm": "557",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -379.8,
+     -216.9
+    ],
+    [
+     -379.8,
+     -207.9
+    ],
+    [
+     -379.8,
+     -164.4
+    ]
+   ],
+   "length": 52.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R305",
+   "osm": "561",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -33.9,
+     -365.0
+    ],
+    [
+     -32.6,
+     -272.8
+    ],
+    [
+     -32.3,
+     -248.1
+    ],
+    [
+     -32.1,
+     -238.9
+    ],
+    [
+     -32.0,
+     -229.6
+    ],
+    [
+     -31.8,
+     -219.5
+    ]
+   ],
+   "length": 145.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R306",
+   "osm": "574",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -147.9,
+     -332.6
+    ],
+    [
+     -119.8,
+     -332.6
+    ]
+   ],
+   "length": 28.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R307",
+   "osm": "575",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -40.1,
+     -443.1
+    ],
+    [
+     -33.7,
+     -437.5
+    ],
+    [
+     -33.8,
+     -408.4
+    ]
+   ],
+   "length": 37.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R308",
+   "osm": "576",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -458.6,
+     -468.3
+    ],
+    [
+     -459.6,
+     -459.1
+    ]
+   ],
+   "length": 9.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R309",
+   "osm": "582",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -233.4,
+     -164.1
+    ],
+    [
+     -219.7,
+     -164.0
+    ],
+    [
+     -186.8,
+     -163.8
+    ],
+    [
+     -160.3,
+     -163.7
+    ],
+    [
+     -155.8,
+     -162.1
+    ],
+    [
+     -155.3,
+     -161.4
+    ],
+    [
+     -153.1,
+     -158.1
+    ],
+    [
+     -152.4,
+     -152.2
+    ],
+    [
+     -152.3,
+     -121.2
+    ],
+    [
+     -152.1,
+     -87.7
+    ]
+   ],
+   "length": 153.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R310",
+   "osm": "587",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -97.0,
+     -495.6
+    ],
+    [
+     -66.1,
+     -467.1
+    ],
+    [
+     -40.1,
+     -443.1
+    ]
+   ],
+   "length": 77.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R311",
+   "osm": "589",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -71.8,
+     -364.8
+    ],
+    [
+     -99.6,
+     -400.8
+    ]
+   ],
+   "length": 45.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R312",
+   "osm": "592",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -33.8,
+     -408.4
+    ],
+    [
+     -34.0,
+     -403.8
+    ],
+    [
+     -33.9,
+     -365.0
+    ],
+    [
+     -35.3,
+     -365.0
+    ],
+    [
+     -70.3,
+     -364.9
+    ],
+    [
+     -71.8,
+     -364.8
+    ]
+   ],
+   "length": 81.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R313",
+   "osm": "593",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -144.7,
+     -496.8
+    ],
+    [
+     -120.0,
+     -496.9
+    ]
+   ],
+   "length": 24.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R314",
+   "osm": "595",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -147.9,
+     -332.6
+    ],
+    [
+     -147.9,
+     -344.4
+    ]
+   ],
+   "length": 11.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R315",
+   "osm": "606",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -312.9,
+     -477.7
+    ],
+    [
+     -304.7,
+     -477.7
+    ]
+   ],
+   "length": 8.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R316",
+   "osm": "608",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -307.8,
+     -253.3
+    ],
+    [
+     -305.0,
+     -250.4
+    ],
+    [
+     -302.9,
+     -247.2
+    ],
+    [
+     -301.5,
+     -242.7
+    ],
+    [
+     -301.4,
+     -164.2
+    ]
+   ],
+   "length": 91.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R317",
+   "osm": "612",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -360.4,
+     -297.4
+    ],
+    [
+     -357.8,
+     -297.3
+    ],
+    [
+     -355.4,
+     -296.1
+    ],
+    [
+     -352.4,
+     -294.1
+    ]
+   ],
+   "length": 8.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R318",
+   "osm": "620",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -168.7,
+     -214.9
+    ],
+    [
+     -136.4,
+     -179.8
+    ]
+   ],
+   "length": 47.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R319",
+   "osm": "631",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -289.0,
+     -435.4
+    ],
+    [
+     -289.0,
+     -427.4
+    ],
+    [
+     -288.6,
+     -424.6
+    ],
+    [
+     -287.2,
+     -420.9
+    ],
+    [
+     -284.7,
+     -417.2
+    ],
+    [
+     -282.0,
+     -414.5
+    ],
+    [
+     -279.7,
+     -413.4
+    ]
+   ],
+   "length": 25.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R320",
+   "osm": "633",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -468.6,
+     -375.6
+    ],
+    [
+     -446.9,
+     -375.7
+    ],
+    [
+     -407.7,
+     -375.7
+    ],
+    [
+     -388.7,
+     -375.7
+    ],
+    [
+     -370.7,
+     -375.8
+    ]
+   ],
+   "length": 97.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R321",
+   "osm": "637",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -176.1,
+     -480.1
+    ],
+    [
+     -171.0,
+     -484.9
+    ]
+   ],
+   "length": 7.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R322",
+   "osm": "646",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -109.1,
+     -438.5
+    ],
+    [
+     -107.2,
+     -440.2
+    ],
+    [
+     -104.4,
+     -441.1
+    ],
+    [
+     -102.4,
+     -440.9
+    ],
+    [
+     -100.7,
+     -440.2
+    ],
+    [
+     -99.5,
+     -439.2
+    ]
+   ],
+   "length": 10.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R323",
+   "osm": "665",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -119.8,
+     -332.6
+    ],
+    [
+     -97.6,
+     -310.2
+    ]
+   ],
+   "length": 31.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R324",
+   "osm": "667",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -423.9,
+     -326.9
+    ],
+    [
+     -424.0,
+     -297.3
+    ]
+   ],
+   "length": 29.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R325",
+   "osm": "669",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -77.2,
+     -455.7
+    ],
+    [
+     -96.3,
+     -436.0
+    ]
+   ],
+   "length": 27.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R326",
+   "osm": "674",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -294.6,
+     -339.5
+    ],
+    [
+     -295.6,
+     -338.5
+    ],
+    [
+     -310.0,
+     -323.1
+    ]
+   ],
+   "length": 22.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R327",
+   "osm": "12705",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -98.2,
+     -229.4
+    ],
+    [
+     -95.9,
+     -229.4
+    ],
+    [
+     -79.6,
+     -229.6
+    ],
+    [
+     -59.8,
+     -229.6
+    ],
+    [
+     -34.8,
+     -229.6
+    ],
+    [
+     -32.0,
+     -229.6
+    ]
+   ],
+   "length": 66.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R328",
+   "osm": "12713",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -349.7,
+     -358.1
+    ],
+    [
+     -355.0,
+     -352.6
+    ],
+    [
+     -360.4,
+     -348.2
+    ]
+   ],
+   "length": 14.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R329",
+   "osm": "12812",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -279.7,
+     -413.4
+    ],
+    [
+     -277.3,
+     -412.4
+    ],
+    [
+     -274.8,
+     -411.9
+    ],
+    [
+     -272.7,
+     -411.7
+    ],
+    [
+     -270.6,
+     -411.7
+    ],
+    [
+     -269.1,
+     -412.0
+    ],
+    [
+     -267.5,
+     -412.4
+    ],
+    [
+     -264.6,
+     -413.6
+    ]
+   ],
+   "length": 15.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R330",
+   "osm": "12819",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -407.7,
+     -375.7
+    ],
+    [
+     -407.7,
+     -339.7
+    ],
+    [
+     -407.6,
+     -326.9
+    ]
+   ],
+   "length": 48.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R331",
+   "osm": "12918",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -150.0,
+     -463.8
+    ],
+    [
+     -119.2,
+     -495.4
+    ]
+   ],
+   "length": 44.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R332",
+   "osm": "12919",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -162.6,
+     -476.4
+    ],
+    [
+     -150.0,
+     -463.8
+    ]
+   ],
+   "length": 17.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R333",
+   "osm": "12927",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -179.1,
+     -307.2
+    ],
+    [
+     -189.5,
+     -296.7
+    ],
+    [
+     -197.3,
+     -288.8
+    ]
+   ],
+   "length": 25.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R334",
+   "osm": "13236",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -214.9,
+     -341.5
+    ],
+    [
+     -193.7,
+     -364.1
+    ]
+   ],
+   "length": 31.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R335",
+   "osm": "13237",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -229.7,
+     -325.8
+    ],
+    [
+     -214.9,
+     -341.5
+    ]
+   ],
+   "length": 21.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R336",
+   "osm": "13238",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -255.4,
+     -300.7
+    ],
+    [
+     -249.0,
+     -305.3
+    ],
+    [
+     -229.7,
+     -325.8
+    ]
+   ],
+   "length": 36.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R337",
+   "osm": "13265",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -370.7,
+     -375.8
+    ],
+    [
+     -360.3,
+     -366.6
+    ]
+   ],
+   "length": 13.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R338",
+   "osm": "13895",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -31.8,
+     -219.5
+    ],
+    [
+     -31.8,
+     -215.0
+    ]
+   ],
+   "length": 4.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R339",
+   "osm": "13896",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -5.2,
+     -229.9
+    ],
+    [
+     -32.0,
+     -229.6
+    ]
+   ],
+   "length": 26.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R340",
+   "osm": "13897",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -31.8,
+     -219.5
+    ],
+    [
+     -5.0,
+     -219.8
+    ]
+   ],
+   "length": 26.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R341",
+   "osm": "13898",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -98.2,
+     -215.3
+    ],
+    [
+     -70.7,
+     -215.2
+    ],
+    [
+     -31.8,
+     -215.0
+    ]
+   ],
+   "length": 66.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R342",
+   "osm": "13899",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -31.8,
+     -215.0
+    ],
+    [
+     -30.1,
+     -106.9
+    ]
+   ],
+   "length": 108.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R343",
+   "osm": "13900",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -379.8,
+     -216.9
+    ],
+    [
+     -346.6,
+     -217.0
+    ]
+   ],
+   "length": 33.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R344",
+   "osm": "13903",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -390.3,
+     -409.8
+    ],
+    [
+     -388.7,
+     -406.8
+    ],
+    [
+     -388.7,
+     -403.2
+    ],
+    [
+     -388.7,
+     -375.7
+    ]
+   ],
+   "length": 34.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R345",
+   "osm": "13904",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -50.9,
+     -415.6
+    ],
+    [
+     -34.0,
+     -403.8
+    ]
+   ],
+   "length": 20.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R346",
+   "osm": "13905",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -40.1,
+     -443.1
+    ],
+    [
+     -50.0,
+     -432.6
+    ]
+   ],
+   "length": 14.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R347",
+   "osm": "13916",
+   "name": "",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -349.7,
+     -358.1
+    ],
+    [
+     -329.5,
+     -340.2
+    ],
+    [
+     -310.0,
+     -323.1
+    ]
+   ],
+   "length": 52.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R348",
+   "osm": "visual-link",
+   "name": "中石路接头",
+   "class": "service",
+   "campus": "north",
+   "width": 6.0,
+   "line": [
+    [
+     -152.1,
+     -87.7
+    ],
+    [
+     -151.8,
+     -76.5
+    ]
+   ],
+   "length": 11.2,
+   "arterial": false,
+   "visualOnly": true,
+   "sourceClass": "service-link",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R349",
+   "osm": "324",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -265.4,
+     -50.9
+    ],
+    [
+     -265.4,
+     -67.5
+    ]
+   ],
+   "length": 16.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R350",
+   "osm": "331",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -260.1,
+     55.3
+    ],
+    [
+     -260.0,
+     58.6
+    ]
+   ],
+   "length": 3.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R351",
+   "osm": "333",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -202.7,
+     55.3
+    ],
+    [
+     -202.7,
+     58.6
+    ]
+   ],
+   "length": 3.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R352",
+   "osm": "334",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -276.2,
+     -50.8
+    ],
+    [
+     -265.4,
+     -50.9
+    ]
+   ],
+   "length": 10.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R353",
+   "osm": "346",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -265.4,
+     -26.2
+    ],
+    [
+     -232.1,
+     -26.1
+    ]
+   ],
+   "length": 33.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R354",
+   "osm": "412",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -320.2,
+     2.9
+    ],
+    [
+     -313.1,
+     2.8
+    ],
+    [
+     -308.3,
+     -3.1
+    ],
+    [
+     -303.0,
+     -7.1
+    ],
+    [
+     -296.9,
+     -10.4
+    ],
+    [
+     -289.6,
+     -12.3
+    ],
+    [
+     -283.5,
+     -13.3
+    ],
+    [
+     -275.7,
+     -13.3
+    ],
+    [
+     -269.1,
+     -14.0
+    ],
+    [
+     -265.4,
+     -15.7
+    ]
+   ],
+   "length": 60.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R355",
+   "osm": "482",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -424.7,
+     29.0
+    ],
+    [
+     -442.6,
+     29.0
+    ]
+   ],
+   "length": 17.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R356",
+   "osm": "484",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -265.3,
+     -0.2
+    ],
+    [
+     -281.5,
+     -0.3
+    ]
+   ],
+   "length": 16.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R357",
+   "osm": "504",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -462.8,
+     67.5
+    ],
+    [
+     -462.8,
+     60.0
+    ]
+   ],
+   "length": 7.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R358",
+   "osm": "510",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -424.7,
+     -19.1
+    ],
+    [
+     -398.3,
+     -19.1
+    ]
+   ],
+   "length": 26.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R359",
+   "osm": "516",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -254.2,
+     55.3
+    ],
+    [
+     -254.2,
+     52.0
+    ]
+   ],
+   "length": 3.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R360",
+   "osm": "552",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -224.0,
+     -0.2
+    ],
+    [
+     -224.0,
+     -3.4
+    ]
+   ],
+   "length": 3.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R361",
+   "osm": "568",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -239.3,
+     -0.2
+    ],
+    [
+     -254.1,
+     -0.2
+    ]
+   ],
+   "length": 14.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R362",
+   "osm": "569",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -328.3,
+     13.4
+    ],
+    [
+     -361.7,
+     14.3
+    ]
+   ],
+   "length": 33.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R363",
+   "osm": "577",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -265.5,
+     -84.7
+    ],
+    [
+     -265.5,
+     -79.7
+    ],
+    [
+     -265.5,
+     -73.2
+    ],
+    [
+     -265.4,
+     -67.5
+    ]
+   ],
+   "length": 17.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R364",
+   "osm": "584",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -201.5,
+     -0.3
+    ],
+    [
+     -224.0,
+     -0.2
+    ],
+    [
+     -239.3,
+     -0.2
+    ]
+   ],
+   "length": 37.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R365",
+   "osm": "591",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -462.2,
+     -49.5
+    ],
+    [
+     -462.0,
+     -44.6
+    ]
+   ],
+   "length": 4.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R366",
+   "osm": "624",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -175.4,
+     55.2
+    ],
+    [
+     -175.4,
+     59.0
+    ]
+   ],
+   "length": 3.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R367",
+   "osm": "644",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -320.1,
+     -25.3
+    ],
+    [
+     -314.6,
+     -27.9
+    ],
+    [
+     -310.5,
+     -29.5
+    ],
+    [
+     -306.1,
+     -30.0
+    ],
+    [
+     -300.6,
+     -29.8
+    ],
+    [
+     -294.2,
+     -28.5
+    ],
+    [
+     -288.3,
+     -27.7
+    ],
+    [
+     -284.1,
+     -27.9
+    ],
+    [
+     -279.6,
+     -28.7
+    ],
+    [
+     -274.7,
+     -31.3
+    ],
+    [
+     -270.9,
+     -35.0
+    ],
+    [
+     -268.5,
+     -38.5
+    ],
+    [
+     -266.9,
+     -41.6
+    ],
+    [
+     -265.4,
+     -44.4
+    ]
+   ],
+   "length": 63.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R368",
+   "osm": "668",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -254.1,
+     -0.2
+    ],
+    [
+     -254.3,
+     4.5
+    ]
+   ],
+   "length": 4.7,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R369",
+   "osm": "12898",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -379.4,
+     -87.0
+    ],
+    [
+     -379.4,
+     -82.1
+    ],
+    [
+     -286.4,
+     -85.6
+    ]
+   ],
+   "length": 97.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R370",
+   "osm": "13289",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -254.1,
+     -0.2
+    ],
+    [
+     -265.3,
+     -0.2
+    ]
+   ],
+   "length": 11.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R371",
+   "osm": "13290",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -265.3,
+     -0.2
+    ],
+    [
+     -265.4,
+     -15.7
+    ]
+   ],
+   "length": 15.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R372",
+   "osm": "13291",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -265.4,
+     -15.7
+    ],
+    [
+     -265.4,
+     -26.2
+    ]
+   ],
+   "length": 10.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R373",
+   "osm": "13292",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -265.4,
+     -26.2
+    ],
+    [
+     -265.4,
+     -44.4
+    ]
+   ],
+   "length": 18.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R374",
+   "osm": "13293",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -265.4,
+     -44.4
+    ],
+    [
+     -265.4,
+     -50.9
+    ]
+   ],
+   "length": 6.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R375",
+   "osm": "13908",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -489.6,
+     67.5
+    ],
+    [
+     -462.8,
+     67.5
+    ],
+    [
+     -424.7,
+     67.4
+    ]
+   ],
+   "length": 64.8,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R376",
+   "osm": "13911",
+   "name": "",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -316.2,
+     -50.5
+    ],
+    [
+     -276.2,
+     -50.8
+    ]
+   ],
+   "length": 40.0,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R377",
+   "osm": "12689",
+   "name": "steps",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -254.2,
+     52.0
+    ],
+    [
+     -254.3,
+     48.1
+    ]
+   ],
+   "length": 3.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R378",
+   "osm": "12182",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -361.7,
+     14.3
+    ],
+    [
+     -370.1,
+     14.5
+    ]
+   ],
+   "length": 8.4,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R379",
+   "osm": "12183",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -398.3,
+     -19.1
+    ],
+    [
+     -389.4,
+     -19.1
+    ]
+   ],
+   "length": 8.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R380",
+   "osm": "12185",
+   "name": "人行虚线",
+   "class": "pedestrian",
+   "campus": "south",
+   "width": 3.0,
+   "line": [
+    [
+     -462.8,
+     60.0
+    ],
+    [
+     -462.7,
+     56.3
+    ]
+   ],
+   "length": 3.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "pedestrian",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R381",
+   "osm": "390",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -254.2,
+     55.3
+    ],
+    [
+     -202.7,
+     55.3
+    ],
+    [
+     -175.4,
+     55.2
+    ],
+    [
+     -164.5,
+     55.2
+    ],
+    [
+     -160.7,
+     55.2
+    ],
+    [
+     -158.0,
+     51.8
+    ],
+    [
+     -157.8,
+     47.6
+    ],
+    [
+     -160.7,
+     41.8
+    ],
+    [
+     -187.2,
+     -0.3
+    ]
+   ],
+   "length": 158.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R382",
+   "osm": "404",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -316.2,
+     -50.5
+    ],
+    [
+     -320.1,
+     -50.5
+    ],
+    [
+     -424.7,
+     -49.7
+    ]
+   ],
+   "length": 108.5,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R383",
+   "osm": "493",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -187.2,
+     -0.3
+    ],
+    [
+     -201.5,
+     -0.3
+    ]
+   ],
+   "length": 14.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R384",
+   "osm": "522",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -320.1,
+     -25.3
+    ],
+    [
+     -320.1,
+     -50.5
+    ]
+   ],
+   "length": 25.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R385",
+   "osm": "546",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -424.7,
+     -49.7
+    ],
+    [
+     -424.7,
+     -19.1
+    ],
+    [
+     -424.7,
+     29.0
+    ],
+    [
+     -424.7,
+     67.4
+    ]
+   ],
+   "length": 117.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R386",
+   "osm": "563",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -495.8,
+     -49.2
+    ],
+    [
+     -498.3,
+     -47.9
+    ],
+    [
+     -499.1,
+     -45.0
+    ],
+    [
+     -496.0,
+     62.0
+    ],
+    [
+     -494.8,
+     65.4
+    ],
+    [
+     -492.4,
+     66.8
+    ],
+    [
+     -489.6,
+     67.5
+    ]
+   ],
+   "length": 122.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R387",
+   "osm": "616",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -265.4,
+     -50.9
+    ],
+    [
+     -265.4,
+     -67.5
+    ]
+   ],
+   "length": 16.6,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R388",
+   "osm": "623",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -320.1,
+     -25.3
+    ],
+    [
+     -320.2,
+     2.9
+    ]
+   ],
+   "length": 28.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R389",
+   "osm": "12984",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -316.4,
+     -71.8
+    ],
+    [
+     -316.2,
+     -50.5
+    ]
+   ],
+   "length": 21.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R390",
+   "osm": "13286",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -328.3,
+     3.1
+    ],
+    [
+     -320.2,
+     2.9
+    ]
+   ],
+   "length": 8.2,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R391",
+   "osm": "13287",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -260.1,
+     55.3
+    ],
+    [
+     -254.2,
+     55.3
+    ]
+   ],
+   "length": 5.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R392",
+   "osm": "13288",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -328.3,
+     55.5
+    ],
+    [
+     -260.1,
+     55.3
+    ]
+   ],
+   "length": 68.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R393",
+   "osm": "13906",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -201.5,
+     -0.3
+    ],
+    [
+     -201.8,
+     -69.4
+    ]
+   ],
+   "length": 69.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R394",
+   "osm": "13907",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -328.3,
+     55.5
+    ],
+    [
+     -328.3,
+     13.4
+    ],
+    [
+     -328.3,
+     3.1
+    ]
+   ],
+   "length": 52.3,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R395",
+   "osm": "13909",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -424.7,
+     67.4
+    ],
+    [
+     -332.2,
+     67.3
+    ],
+    [
+     -329.8,
+     65.4
+    ],
+    [
+     -328.3,
+     62.0
+    ],
+    [
+     -328.3,
+     55.5
+    ]
+   ],
+   "length": 105.9,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R396",
+   "osm": "13910",
+   "name": "",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -424.7,
+     -49.7
+    ],
+    [
+     -462.2,
+     -49.5
+    ],
+    [
+     -495.8,
+     -49.2
+    ]
+   ],
+   "length": 71.1,
+   "arterial": false,
+   "visualOnly": false,
+   "sourceClass": "service",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R397",
+   "osm": "12902",
+   "name": "中石路",
+   "class": "service",
+   "campus": "south",
+   "width": 8.0,
+   "line": [
+    [
+     -107.0,
+     -77.8
+    ],
+    [
+     -265.5,
+     -73.2
+    ],
+    [
+     -316.4,
+     -71.8
+    ],
+    [
+     -507.7,
+     -66.4
+    ],
+    [
+     -523.7,
+     -65.8
+    ],
+    [
+     -528.0,
+     -65.7
+    ]
+   ],
+   "length": 421.2,
+   "arterial": true,
+   "visualOnly": true,
+   "sourceClass": "secondary",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R398",
+   "osm": "visual-link",
+   "name": "中石路接头",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -265.4,
+     -67.5
+    ],
+    [
+     -265.6,
+     -73.2
+    ]
+   ],
+   "length": 5.7,
+   "arterial": false,
+   "visualOnly": true,
+   "sourceClass": "service-link",
+   "source": "geojson-official"
+  },
+  {
+   "id": "R399",
+   "osm": "visual-link",
+   "name": "中石路接头",
+   "class": "service",
+   "campus": "south",
+   "width": 6.0,
+   "line": [
+    [
+     -201.8,
+     -69.4
+    ],
+    [
+     -202.0,
+     -75.1
+    ]
+   ],
+   "length": 5.7,
+   "arterial": false,
+   "visualOnly": true,
+   "sourceClass": "service-link",
+   "source": "geojson-official"
+  }
+ ]
+}

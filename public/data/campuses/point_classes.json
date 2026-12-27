@@ -1,0 +1,2439 @@
+{
+ "meta": {
+  "version": 1,
+  "generatedAt": "2026-10-29T07:51:23Z",
+  "source": "buildings3d.json（category / building_type）+ graph.json（最近路网节点）",
+  "rule": "先按 category/building_type 归类，再按显式覆盖表修正；未命中的一律 other",
+  "classes": {
+   "teaching": {
+    "label": "教学楼",
+    "color": "#2f6fd0",
+    "desc": "教学楼、实验楼、图书馆"
+   },
+   "dorm": {
+    "label": "宿舍",
+    "color": "#e0653f",
+    "desc": "学生公寓、招待所"
+   },
+   "venue": {
+    "label": "场馆",
+    "color": "#53a86b",
+    "desc": "体育馆、游泳馆、球场、看台"
+   },
+   "admin": {
+    "label": "行政",
+    "color": "#8a63d2",
+    "desc": "办公楼、校医院、交流中心"
+   },
+   "dining": {
+    "label": "食堂",
+    "color": "#e0a92f",
+    "desc": "食堂、餐厅"
+   },
+   "other": {
+    "label": "其他",
+    "color": "#9aa0a6",
+    "desc": "设备房、门卫、雕像、超市等，按要求忽略"
+   }
+  },
+  "note": "other 类按要求忽略，不配巡检点；其余每栋配一个巡检点候选，落在最近路网节点"
+ },
+ "overrides": [
+  {
+   "id": "G3D-B003",
+   "name": "体育馆",
+   "class": "venue",
+   "reason": "北校小体育馆（112 m²），按名称归场馆"
+  },
+  {
+   "id": "G3D-B012",
+   "name": "国际交流中心",
+   "class": "admin",
+   "reason": "接待与对外事务，归行政"
+  },
+  {
+   "id": "G3D-B028",
+   "name": "看台",
+   "class": "venue",
+   "reason": "运动场看台，归场馆"
+  },
+  {
+   "id": "G3D-B038",
+   "name": "健身房",
+   "class": "venue",
+   "reason": "室内健身场馆，归场馆"
+  },
+  {
+   "id": "G3D-B047",
+   "name": "体育馆",
+   "class": "venue",
+   "reason": "南校小体育馆（216 m²），按名称归场馆"
+  },
+  {
+   "id": "G3D-B051",
+   "name": "教工活动中心",
+   "class": "venue",
+   "reason": "教职工活动场馆，归场馆"
+  },
+  {
+   "id": "G3D-B074",
+   "name": "翠宫招待所",
+   "class": "dorm",
+   "reason": "姐姐大人指定：招待所按宿舍归口"
+  },
+  {
+   "id": "G3D-B091",
+   "name": "学生活动中心",
+   "class": "admin",
+   "reason": "公共活动/事务类，归行政"
+  }
+ ],
+ "buildings": [
+  {
+   "id": "G3D-B001",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 24.1,
+   "centroid": [
+    -480.7,
+    -439.7
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B002",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 446.6,
+   "centroid": [
+    -487.6,
+    -494.6
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B003",
+   "name": "体育馆",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "other/others",
+   "areaM2": 112.5,
+   "centroid": [
+    -404.4,
+    -261.6
+   ],
+   "patrolPoint": {
+    "node": "N032",
+    "nodeType": "junction",
+    "snapM": 12.5,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -402.7,
+     -249.2
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B004",
+   "name": "升旗台",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 4.7,
+   "centroid": [
+    217.1,
+    216.0
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B005",
+   "name": "东配电房",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 634.4,
+   "centroid": [
+    -153.0,
+    -348.2
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B006",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 39.4,
+   "centroid": [
+    -495.1,
+    -380.9
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B007",
+   "name": "汇才学生公寓5号楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1435.7,
+   "centroid": [
+    282.4,
+    23.4
+   ],
+   "patrolPoint": {
+    "node": "N120",
+    "nodeType": "junction",
+    "snapM": 34.4,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     320.7,
+     15.5
+    ],
+    "insideBuilding": "汇才学生公寓5号楼",
+    "depthM": 0.72,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B008",
+   "name": "化工楼D座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 584.8,
+   "centroid": [
+    -171.2,
+    -498.9
+   ],
+   "patrolPoint": {
+    "node": "N220",
+    "nodeType": "junction",
+    "snapM": 10.1,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -175.3,
+     -489.7
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B009",
+   "name": "(无名)",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 49.2,
+   "centroid": [
+    89.8,
+    151.2
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B010",
+   "name": "体育馆",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "sports/gymnasium",
+   "areaM2": 2255.4,
+   "centroid": [
+    -362.0,
+    -248.5
+   ],
+   "patrolPoint": {
+    "node": "N043",
+    "nodeType": "junction",
+    "snapM": 23.6,
+    "active": true,
+    "pointName": "体育馆",
+    "graphNode": "P017",
+    "marker": [
+     -383.6,
+     -239.0
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B011",
+   "name": "化工楼C座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 1198.0,
+   "centroid": [
+    -143.9,
+    -436.9
+   ],
+   "patrolPoint": {
+    "node": "N255",
+    "nodeType": "junction",
+    "snapM": 14.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -133.8,
+     -426.1
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B012",
+   "name": "国际交流中心",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "admin",
+   "classLabel": "行政",
+   "taxonomy": "other/service_building",
+   "areaM2": 835.4,
+   "centroid": [
+    -387.8,
+    -315.4
+   ],
+   "patrolPoint": {
+    "node": "N039",
+    "nodeType": "junction",
+    "snapM": 12.7,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -393.3,
+     -326.8
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B013",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 94.3,
+   "centroid": [
+    -411.7,
+    -457.4
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B014",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 15.6,
+   "centroid": [
+    -36.6,
+    -469.2
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B015",
+   "name": "理学院B座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/teaching",
+   "areaM2": 917.5,
+   "centroid": [
+    -355.2,
+    -396.5
+   ],
+   "patrolPoint": {
+    "node": "N056",
+    "nodeType": "junction",
+    "snapM": 11.0,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -368.6,
+     -399.2
+    ],
+    "insideBuilding": "理学院B座",
+    "depthM": 0.13,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B016",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 339.1,
+   "centroid": [
+    -479.3,
+    -407.4
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B017",
+   "name": "第五教学楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/teaching",
+   "areaM2": 2343.7,
+   "centroid": [
+    136.1,
+    159.3
+   ],
+   "patrolPoint": {
+    "node": "N020",
+    "nodeType": "junction",
+    "snapM": 20.2,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     119.6,
+     174.9
+    ],
+    "insideBuilding": "第五教学楼",
+    "depthM": 0.02,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B018",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 396.1,
+   "centroid": [
+    -379.5,
+    -414.4
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B019",
+   "name": "东教学楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/teaching",
+   "areaM2": 2743.6,
+   "centroid": [
+    215.0,
+    148.3
+   ],
+   "patrolPoint": {
+    "node": "N060",
+    "nodeType": "junction",
+    "snapM": 10.8,
+    "active": true,
+    "pointName": "东教学楼",
+    "graphNode": "P012",
+    "marker": [
+     213.8,
+     137.6
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B020",
+   "name": "协同创新中心",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 941.6,
+   "centroid": [
+    -204.7,
+    -480.4
+   ],
+   "patrolPoint": {
+    "node": "P015",
+    "nodeType": "poi",
+    "snapM": 16.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -188.8,
+     -475.3
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B021",
+   "name": "(无名)",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 456.8,
+   "centroid": [
+    72.2,
+    240.8
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B022",
+   "name": "(无名)",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 79.3,
+   "centroid": [
+    -219.8,
+    63.6
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B023",
+   "name": "青年园公寓3号楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1048.3,
+   "centroid": [
+    -335.5,
+    -101.8
+   ],
+   "patrolPoint": {
+    "node": "N094",
+    "nodeType": "junction",
+    "snapM": 11.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -324.4,
+     -111.0
+    ],
+    "insideBuilding": "青年园公寓3号楼",
+    "depthM": 0.09,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B024",
+   "name": "第四教学楼",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/teaching",
+   "areaM2": 1862.5,
+   "centroid": [
+    -234.8,
+    -32.7
+   ],
+   "patrolPoint": {
+    "node": "N033",
+    "nodeType": "junction",
+    "snapM": 31.3,
+    "active": true,
+    "pointName": "第四教学楼（逸夫楼）",
+    "graphNode": "N033",
+    "marker": [
+     -253.0,
+     -26.2
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true,
+    "side": "west"
+   }
+  },
+  {
+   "id": "G3D-B025",
+   "name": "东门",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/part_entrance",
+   "areaM2": 33.5,
+   "centroid": [
+    -24.0,
+    -235.2
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B026",
+   "name": "教学实验中心",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 1102.0,
+   "centroid": [
+    384.4,
+    124.6
+   ],
+   "patrolPoint": {
+    "node": "N146",
+    "nodeType": "junction",
+    "snapM": 9.1,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     384.9,
+     136.5
+    ],
+    "insideBuilding": "教学实验中心",
+    "depthM": 0.28,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B027",
+   "name": "理学院A座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/teaching",
+   "areaM2": 2461.5,
+   "centroid": [
+    -340.6,
+    -462.5
+   ],
+   "patrolPoint": {
+    "node": "N062",
+    "nodeType": "junction",
+    "snapM": 19.0,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -358.7,
+     -456.8
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B028",
+   "name": "看台",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "other/others",
+   "areaM2": 894.4,
+   "centroid": [
+    -496.6,
+    -169.9
+   ],
+   "patrolPoint": null,
+   "fieldAccess": "fenced",
+   "fieldNote": "运动场看台，铁网围合，机器狗无法进入"
+  },
+  {
+   "id": "G3D-B029",
+   "name": "主楼B座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "admin",
+   "classLabel": "行政",
+   "taxonomy": "office/administration",
+   "areaM2": 2438.5,
+   "centroid": [
+    -104.2,
+    -122.0
+   ],
+   "patrolPoint": {
+    "node": "N269",
+    "nodeType": "junction",
+    "snapM": 13.9,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -119.1,
+     -131.1
+    ],
+    "insideBuilding": "主楼B座",
+    "depthM": 1.01,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B030",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 71.8,
+   "centroid": [
+    -317.3,
+    -124.5
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B031",
+   "name": "第二食堂",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dining",
+   "classLabel": "食堂",
+   "taxonomy": "dining/canteen",
+   "areaM2": 1748.8,
+   "centroid": [
+    -183.2,
+    -255.3
+   ],
+   "patrolPoint": {
+    "node": "N250",
+    "nodeType": "junction",
+    "snapM": 46.4,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -157.0,
+     -285.3
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true,
+    "side": "northeast"
+   }
+  },
+  {
+   "id": "G3D-B032",
+   "name": "汇才学生公寓4号楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1472.0,
+   "centroid": [
+    371.6,
+    -28.3
+   ],
+   "patrolPoint": {
+    "node": "N145",
+    "nodeType": "junction",
+    "snapM": 10.3,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     383.3,
+     -33.8
+    ],
+    "insideBuilding": "汇才学生公寓4号楼",
+    "depthM": 0.02,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B033",
+   "name": "声波测井实验室",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 305.0,
+   "centroid": [
+    -200.6,
+    63.3
+   ],
+   "patrolPoint": {
+    "node": "N048",
+    "nodeType": "junction",
+    "snapM": 5.1,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -203.9,
+     56.0
+    ],
+    "insideBuilding": "声波测井实验室",
+    "depthM": 0.4,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B034",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 476.6,
+   "centroid": [
+    -382.7,
+    -438.8
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B035",
+   "name": "化工楼A座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 1626.7,
+   "centroid": [
+    -109.8,
+    -471.4
+   ],
+   "patrolPoint": {
+    "node": "P024",
+    "nodeType": "poi",
+    "snapM": 24.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -132.3,
+     -481.9
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B036",
+   "name": "留学生公寓",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1001.2,
+   "centroid": [
+    -377.0,
+    -354.7
+   ],
+   "patrolPoint": {
+    "node": "N058",
+    "nodeType": "junction",
+    "snapM": 17.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -360.4,
+     -348.2
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B037",
+   "name": "第三教学楼",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/teaching",
+   "areaM2": 5181.5,
+   "centroid": [
+    -382.1,
+    5.3
+   ],
+   "patrolPoint": {
+    "node": "N015",
+    "nodeType": "junction",
+    "snapM": 15.2,
+    "active": true,
+    "pointName": "第三教学楼",
+    "graphNode": "P003",
+    "marker": [
+     -370.1,
+     14.5
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B038",
+   "name": "健身房",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "other/service_building",
+   "areaM2": 890.1,
+   "centroid": [
+    -344.3,
+    -180.2
+   ],
+   "patrolPoint": {
+    "node": "N078",
+    "nodeType": "junction",
+    "snapM": 7.1,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -344.3,
+     -170.6
+    ],
+    "insideBuilding": "健身房",
+    "depthM": 0.05,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B039",
+   "name": "保安亭",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 34.5,
+   "centroid": [
+    26.9,
+    65.7
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B040",
+   "name": "提高采收率研究院",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 492.7,
+   "centroid": [
+    -74.9,
+    -408.4
+   ],
+   "patrolPoint": {
+    "node": "N328",
+    "nodeType": "junction",
+    "snapM": 13.4,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -73.9,
+     -421.8
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B041",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 189.1,
+   "centroid": [
+    -109.5,
+    -308.6
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B042",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 76.5,
+   "centroid": [
+    -464.7,
+    -484.6
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B043",
+   "name": "主楼C座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "admin",
+   "classLabel": "行政",
+   "taxonomy": "office/administration",
+   "areaM2": 1847.7,
+   "centroid": [
+    -54.9,
+    -146.5
+   ],
+   "patrolPoint": {
+    "node": "N335",
+    "nodeType": "junction",
+    "snapM": 15.9,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -72.8,
+     -150.4
+    ],
+    "insideBuilding": "主楼C座",
+    "depthM": 0.01,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B044",
+   "name": "第三食堂",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "dining",
+   "classLabel": "食堂",
+   "taxonomy": "dining/canteen",
+   "areaM2": 2975.2,
+   "centroid": [
+    197.4,
+    -17.7
+   ],
+   "patrolPoint": {
+    "node": "N048",
+    "nodeType": "junction",
+    "snapM": 8.5,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     194.7,
+     -25.7
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B045",
+   "name": "联合纳米岩石物理实验室",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 418.7,
+   "centroid": [
+    -263.4,
+    64.7
+   ],
+   "patrolPoint": {
+    "node": "N037",
+    "nodeType": "junction",
+    "snapM": 7.0,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -258.7,
+     56.3
+    ],
+    "insideBuilding": "联合纳米岩石物理实验室",
+    "depthM": 0.13,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B046",
+   "name": "汇才学生公寓7号楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1041.9,
+   "centroid": [
+    155.7,
+    237.4
+   ],
+   "patrolPoint": {
+    "node": "N036",
+    "nodeType": "junction",
+    "snapM": 32.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     166.0,
+     206.2
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B047",
+   "name": "体育馆",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "other/others",
+   "areaM2": 215.9,
+   "centroid": [
+    -175.0,
+    63.3
+   ],
+   "patrolPoint": {
+    "node": "N053",
+    "nodeType": "junction",
+    "snapM": 4.3,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -175.7,
+     55.7
+    ],
+    "insideBuilding": "体育馆",
+    "depthM": 0.8,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B048",
+   "name": "青年园公寓4号楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 499.1,
+   "centroid": [
+    -364.0,
+    -115.8
+   ],
+   "patrolPoint": {
+    "node": "N064",
+    "nodeType": "junction",
+    "snapM": 11.7,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -353.5,
+     -125.4
+    ],
+    "insideBuilding": "青年园公寓4号楼",
+    "depthM": 0.05,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B049",
+   "name": "地质楼",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 3412.7,
+   "centroid": [
+    -248.8,
+    24.9
+   ],
+   "patrolPoint": {
+    "node": "N042",
+    "nodeType": "junction",
+    "snapM": 25.7,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -254.1,
+     -0.2
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B050",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 9.4,
+   "centroid": [
+    -34.6,
+    -465.2
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B051",
+   "name": "教工活动中心",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "other/others",
+   "areaM2": 1307.6,
+   "centroid": [
+    -125.9,
+    -397.4
+   ],
+   "patrolPoint": {
+    "node": "N267",
+    "nodeType": "junction",
+    "snapM": 10.3,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -117.5,
+     -403.4
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B052",
+   "name": "汇才学生公寓3号楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1485.8,
+   "centroid": [
+    278.4,
+    -24.4
+   ],
+   "patrolPoint": {
+    "node": "N093",
+    "nodeType": "junction",
+    "snapM": 13.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     266.2,
+     -30.8
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B053",
+   "name": "青年园公寓1号楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 678.5,
+   "centroid": [
+    -185.8,
+    -150.2
+   ],
+   "patrolPoint": {
+    "node": "N206",
+    "nodeType": "junction",
+    "snapM": 7.5,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -187.1,
+     -160.2
+    ],
+    "insideBuilding": "青年园公寓1号楼",
+    "depthM": 0.03,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B054",
+   "name": "工程西楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 2513.7,
+   "centroid": [
+    -105.9,
+    -280.9
+   ],
+   "patrolPoint": {
+    "node": "P027",
+    "nodeType": "poi",
+    "snapM": 17.9,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -108.0,
+     -298.7
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B055",
+   "name": "管院公寓北楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 925.2,
+   "centroid": [
+    -430.6,
+    -441.9
+   ],
+   "patrolPoint": {
+    "node": "N019",
+    "nodeType": "junction",
+    "snapM": 32.3,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -427.4,
+     -409.8
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B056",
+   "name": "游泳馆",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "sports/gymnasium",
+   "areaM2": 1958.3,
+   "centroid": [
+    -332.0,
+    -209.5
+   ],
+   "patrolPoint": {
+    "node": "N075",
+    "nodeType": "junction",
+    "snapM": 16.4,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -346.6,
+     -217.0
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B057",
+   "name": "雕像",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 87.5,
+   "centroid": [
+    -267.4,
+    -168.1
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B058",
+   "name": "地下停车场出入口",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 152.9,
+   "centroid": [
+    -194.1,
+    -32.2
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B059",
+   "name": "校医院平房",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "admin",
+   "classLabel": "行政",
+   "taxonomy": "medical/hospital",
+   "areaM2": 332.8,
+   "centroid": [
+    -396.2,
+    -490.9
+   ],
+   "patrolPoint": {
+    "node": "N033",
+    "nodeType": "junction",
+    "snapM": 11.4,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -402.6,
+     -500.4
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B060",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 28.1,
+   "centroid": [
+    -478.4,
+    -439.8
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B061",
+   "name": "主楼A座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "admin",
+   "classLabel": "行政",
+   "taxonomy": "office/administration",
+   "areaM2": 1807.6,
+   "centroid": [
+    -67.2,
+    -182.8
+   ],
+   "patrolPoint": {
+    "node": "N334",
+    "nodeType": "junction",
+    "snapM": 16.1,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -70.7,
+     -198.6
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B062",
+   "name": "安全科技楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/teaching",
+   "areaM2": 1430.8,
+   "centroid": [
+    -205.4,
+    -453.6
+   ],
+   "patrolPoint": {
+    "node": "N182",
+    "nodeType": "junction",
+    "snapM": 18.1,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -220.9,
+     -463.0
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B063",
+   "name": "管院公寓南楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 973.8,
+   "centroid": [
+    -428.2,
+    -400.1
+   ],
+   "patrolPoint": {
+    "node": "N020",
+    "nodeType": "junction",
+    "snapM": 6.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -427.1,
+     -409.5
+    ],
+    "insideBuilding": "管院公寓南楼",
+    "depthM": 0.11,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B064",
+   "name": "(无名)",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 33.5,
+   "centroid": [
+    172.5,
+    252.7
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B065",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 10.5,
+   "centroid": [
+    -172.2,
+    -321.1
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B066",
+   "name": "中油大厦B座",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 1139.4,
+   "centroid": [
+    -462.8,
+    40.5
+   ],
+   "patrolPoint": {
+    "node": "N004",
+    "nodeType": "junction",
+    "snapM": 15.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -462.7,
+     59.7
+    ],
+    "insideBuilding": "中油大厦B座",
+    "depthM": 0.91,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B067",
+   "name": "石亿年华超市",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/service_building",
+   "areaM2": 342.6,
+   "centroid": [
+    148.5,
+    76.8
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B068",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 1077.5,
+   "centroid": [
+    -495.4,
+    -464.5
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B069",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 76.5,
+   "centroid": [
+    -478.5,
+    -383.2
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B070",
+   "name": "汇才学生公寓2号楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1443.8,
+   "centroid": [
+    366.5,
+    -82.7
+   ],
+   "patrolPoint": {
+    "node": "N140",
+    "nodeType": "junction",
+    "snapM": 11.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     376.1,
+     -72.0
+    ],
+    "insideBuilding": "汇才学生公寓2号楼",
+    "depthM": 0.01,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B071",
+   "name": "能源材料微结构实验室",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 635.2,
+   "centroid": [
+    -292.8,
+    2.9
+   ],
+   "patrolPoint": {
+    "node": "N026",
+    "nodeType": "junction",
+    "snapM": 11.7,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -278.7,
+     -1.1
+    ],
+    "insideBuilding": "能源材料微结构实验室",
+    "depthM": 0.39,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B072",
+   "name": "青年园公寓2号楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 940.0,
+   "centroid": [
+    -207.8,
+    -103.2
+   ],
+   "patrolPoint": {
+    "node": "N195",
+    "nodeType": "junction",
+    "snapM": 7.3,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -203.4,
+     -112.0
+    ],
+    "insideBuilding": "青年园公寓2号楼",
+    "depthM": 0.03,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B073",
+   "name": "(无名)",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 22.8,
+   "centroid": [
+    -492.9,
+    69.7
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B074",
+   "name": "翠宫招待所",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "other/others",
+   "areaM2": 3746.9,
+   "centroid": [
+    -452.7,
+    -343.1
+   ],
+   "patrolPoint": {
+    "node": "N016",
+    "nodeType": "junction",
+    "snapM": 28.2,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -446.3,
+     -373.2
+    ],
+    "insideBuilding": "翠宫招待所",
+    "depthM": 0.04,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B075",
+   "name": "中油大厦A座",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 3055.1,
+   "centroid": [
+    -461.2,
+    -7.8
+   ],
+   "patrolPoint": {
+    "node": "N006",
+    "nodeType": "junction",
+    "snapM": 36.8,
+    "active": true,
+    "pointName": "中油大厦",
+    "graphNode": "P001",
+    "marker": [
+     -462.1,
+     -47.8
+    ],
+    "insideBuilding": "中油大厦A座",
+    "depthM": 0.74,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B076",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 90.8,
+   "centroid": [
+    -178.0,
+    -239.4
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B077",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 35.6,
+   "centroid": [
+    -475.7,
+    -439.8
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B078",
+   "name": "汇才学生公寓6号楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1415.0,
+   "centroid": [
+    373.8,
+    18.8
+   ],
+   "patrolPoint": {
+    "node": "N152",
+    "nodeType": "junction",
+    "snapM": 29.1,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     401.0,
+     29.2
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B079",
+   "name": "第一食堂",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dining",
+   "classLabel": "食堂",
+   "taxonomy": "dining/canteen",
+   "areaM2": 1633.9,
+   "centroid": [
+    -136.3,
+    -225.0
+   ],
+   "patrolPoint": {
+    "node": "N262",
+    "nodeType": "junction",
+    "snapM": 35.7,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -122.3,
+     -193.5
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true,
+    "side": "southeast"
+   }
+  },
+  {
+   "id": "G3D-B080",
+   "name": "校医院",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "admin",
+   "classLabel": "行政",
+   "taxonomy": "medical/hospital",
+   "areaM2": 182.6,
+   "centroid": [
+    -465.4,
+    -469.5
+   ],
+   "patrolPoint": {
+    "node": "N013",
+    "nodeType": "junction",
+    "snapM": 6.9,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -458.6,
+     -468.3
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B081",
+   "name": "图书馆",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "library/library",
+   "areaM2": 3363.2,
+   "centroid": [
+    -271.1,
+    -357.1
+   ],
+   "patrolPoint": {
+    "node": "N141",
+    "nodeType": "junction",
+    "snapM": 29.0,
+    "active": true,
+    "pointName": "图书馆",
+    "graphNode": "P013",
+    "marker": [
+     -269.3,
+     -325.2
+    ],
+    "insideBuilding": "图书馆",
+    "depthM": 0.53,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B082",
+   "name": "禾苑餐厅",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dining",
+   "classLabel": "食堂",
+   "taxonomy": "dining/canteen",
+   "areaM2": 471.4,
+   "centroid": [
+    -216.1,
+    -235.4
+   ],
+   "patrolPoint": {
+    "node": "N174",
+    "nodeType": "junction",
+    "snapM": 25.8,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -231.2,
+     -256.4
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B083",
+   "name": "(无名)",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 270.6,
+   "centroid": [
+    -493.4,
+    -439.4
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B084",
+   "name": "青年园公寓5号楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 967.2,
+   "centroid": [
+    -349.4,
+    -148.0
+   ],
+   "patrolPoint": {
+    "node": "N082",
+    "nodeType": "junction",
+    "snapM": 13.5,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -337.4,
+     -137.3
+    ],
+    "insideBuilding": "青年园公寓5号楼",
+    "depthM": 0.02,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B085",
+   "name": "化工楼B座",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 715.7,
+   "centroid": [
+    -72.4,
+    -428.5
+   ],
+   "patrolPoint": {
+    "node": "N328",
+    "nodeType": "junction",
+    "snapM": 6.9,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -73.9,
+     -421.8
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B086",
+   "name": "南门",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/part_entrance",
+   "areaM2": 3.2,
+   "centroid": [
+    -261.6,
+    -83.7
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B087",
+   "name": "配电室",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 227.5,
+   "centroid": [
+    133.1,
+    109.6
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B088",
+   "name": "校医院",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "admin",
+   "classLabel": "行政",
+   "taxonomy": "medical/hospital",
+   "areaM2": 788.5,
+   "centroid": [
+    -427.9,
+    -487.6
+   ],
+   "patrolPoint": {
+    "node": "N018",
+    "nodeType": "junction",
+    "snapM": 8.7,
+    "active": true,
+    "pointName": "校医院",
+    "graphNode": "P014",
+    "marker": [
+     -436.2,
+     -495.9
+    ],
+    "insideBuilding": "校医院",
+    "depthM": 0.53,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B089",
+   "name": "室外走廊",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 76.1,
+   "centroid": [
+    -473.2,
+    -341.4
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B090",
+   "name": "汇才学生公寓1号楼",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "dorm",
+   "classLabel": "宿舍",
+   "taxonomy": "dormitory/student_bedroom",
+   "areaM2": 1430.0,
+   "centroid": [
+    283.4,
+    -75.7
+   ],
+   "patrolPoint": {
+    "node": "N106",
+    "nodeType": "junction",
+    "snapM": 10.7,
+    "active": true,
+    "pointName": "汇才公寓1号楼",
+    "graphNode": "P003",
+    "marker": [
+     294.2,
+     -65.7
+    ],
+    "insideBuilding": "汇才学生公寓1号楼",
+    "depthM": 1.44,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B091",
+   "name": "学生活动中心",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "admin",
+   "classLabel": "行政",
+   "taxonomy": "other/service_building",
+   "areaM2": 1967.9,
+   "centroid": [
+    -177.3,
+    -192.0
+   ],
+   "patrolPoint": {
+    "node": "N205",
+    "nodeType": "junction",
+    "snapM": 29.7,
+    "active": true,
+    "pointName": "学生活动中心",
+    "graphNode": "N205",
+    "marker": [
+     -178.0,
+     -163.1
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true,
+    "side": "south"
+   }
+  },
+  {
+   "id": "G3D-B092",
+   "name": "(无名)",
+   "campus": "south",
+   "campusName": "南校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 129.3,
+   "centroid": [
+    -230.8,
+    64.9
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B093",
+   "name": "工程东楼",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "teaching",
+   "classLabel": "教学楼",
+   "taxonomy": "teaching/experiment_building",
+   "areaM2": 1333.1,
+   "centroid": [
+    -53.5,
+    -319.1
+   ],
+   "patrolPoint": {
+    "node": "N331",
+    "nodeType": "junction",
+    "snapM": 22.6,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -71.8,
+     -332.5
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  },
+  {
+   "id": "G3D-B094",
+   "name": "快递",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/service_building",
+   "areaM2": 237.9,
+   "centroid": [
+    213.3,
+    -80.0
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "G3D-B095",
+   "name": "(无名)",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "other",
+   "classLabel": "其他",
+   "taxonomy": "other/others",
+   "areaM2": 1318.9,
+   "centroid": [
+    77.3,
+    199.2
+   ],
+   "patrolPoint": null
+  },
+  {
+   "id": "LY-B039",
+   "name": "篮球场",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "sports/layout",
+   "areaM2": 0,
+   "centroid": [
+    485.3,
+    194.6
+   ],
+   "patrolPoint": null,
+   "fieldAccess": "fenced",
+   "fieldNote": "球场铁网围合，机器狗无法进入"
+  },
+  {
+   "id": "LY-B043",
+   "name": "运动场",
+   "campus": "east",
+   "campusName": "东校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "sports/layout",
+   "areaM2": 0,
+   "centroid": [
+    569.6,
+    24.8
+   ],
+   "patrolPoint": {
+    "node": "P011",
+    "nodeType": "poi",
+    "snapM": 109.1,
+    "active": true,
+    "pointName": "运动场",
+    "graphNode": "P011",
+    "marker": [
+     617.3,
+     122.9
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   },
+   "fieldAccess": "fenced",
+   "fieldNote": "运动场铁网围合；现有巡检点 P011 就在场地外的路上，按「外围巡检」理解，不进场"
+  },
+  {
+   "id": "LY-B048",
+   "name": "网球场",
+   "campus": "north",
+   "campusName": "北校园",
+   "class": "venue",
+   "classLabel": "场馆",
+   "taxonomy": "sports/layout",
+   "areaM2": 0,
+   "centroid": [
+    -469.5,
+    -278.8
+   ],
+   "patrolPoint": {
+    "node": "N005",
+    "nodeType": "junction",
+    "snapM": 18.3,
+    "active": false,
+    "pointName": null,
+    "graphNode": null,
+    "marker": [
+     -470.2,
+     -297.1
+    ],
+    "insideBuilding": null,
+    "depthM": 0.0,
+    "reachable": true
+   }
+  }
+ ],
+ "summary": {
+  "total": 98,
+  "byClass": {
+   "teaching": 23,
+   "dorm": 16,
+   "venue": 10,
+   "admin": 8,
+   "dining": 4,
+   "other": 37
+  },
+  "byCampus": {
+   "north": {
+    "teaching": 12,
+    "dorm": 9,
+    "venue": 7,
+    "admin": 8,
+    "dining": 3,
+    "other": 24
+   },
+   "south": {
+    "teaching": 8,
+    "dorm": 0,
+    "venue": 1,
+    "admin": 0,
+    "dining": 0,
+    "other": 4
+   },
+   "east": {
+    "teaching": 3,
+    "dorm": 7,
+    "venue": 2,
+    "admin": 0,
+    "dining": 1,
+    "other": 9
+   }
+  },
+  "patrolCandidates": 59,
+  "fencedNoCandidate": 2,
+  "activePatrolPoints": 10
+ }
+}

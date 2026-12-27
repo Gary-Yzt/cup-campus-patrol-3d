@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "note": "场地贴图：track=OBB 1:1 映射；plaza=矩形 1:1 映射",
+  "eastNote": "court=OBB(长轴对贴图横向)；field=OBB，上半绿/下半球场"
+ },
+ "venues": {
+  "G3D-V002": {
+   "tex": "textures/track_qi.png",
+   "mode": "obb",
+   "L": 177.4693933673297,
+   "W": 95.22085564644607
+  },
+  "pond_plaza": {
+   "tex": "textures/plaza_pond.png",
+   "mode": "rect",
+   "x0": -280.5,
+   "z0": -231.96,
+   "x1": -254.56,
+   "z1": -174.1,
+   "width": 25.939999999999998,
+   "length": 57.860000000000014
+  },
+  "G3D-V720": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V733": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V742": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V758": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V772": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V774": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V794": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V810": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V824": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V826": {
+   "tex": "textures/court_tex.png",
+   "mode": "obb"
+  },
+  "G3D-V838": {
+   "tex": "textures/field_east.png",
+   "mode": "rect",
+   "x0": 435.01,
+   "z0": 202.68,
+   "x1": 533.78,
+   "z1": 254.24
+  }
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "meta": {
+  "title": "多四足机器人校园巡检 VRPTW 算例",
+  "version": 1,
+  "units": "SI：距离 m、时间 s、速度 m/s",
+  "source": "data/campuses/{buildings,roads,pois,graph}.json",
+  "campus_count": 3,
+  "patrol_point_count": 10,
+  "notes": [
+   "三校区路网图互不相连（机器狗不能跨市政马路），每校区独立 depot",
+   "K=2 不可行：鸽笼原理，3 个不相连校区只有 2 台犬必有校区无犬覆盖",
+   "K=3 可行：恰好一校区一犬；校区内时间窗强制唯一访问顺序",
+   "K=4 无增益：第 4 台犬无可服务校区，makespan 由重点校区决定"
+  ],
+  "roadSource": "campus_building.geojson（R2 重建）",
+  "recomputedAt": "2026-11-21T00:00:00Z",
+  "pointSidesAppliedAt": 1,
+  "distanceSource": "按 graph.json（blocked 生效 + length=line 弧长）用 Dijkstra 重算；depot 取各校区 graph.depot，跨校区点对为 null（路网互不相连）。2026-11-21 南校园 P003 路边分叉修复后重算：中油大厦 230.6→217.1、第三教学楼 63.5→63.6（主路不再下路贴墙根折回）。2026-11-21 P001 中油大厦路边分叉（Q001）修复后用最终图再次重算：因 P001 仅作任务终点、Q001–P001 岔路长度≈原 V 形下路距离，所有 dist_from_depot_m / travel_from_depot_s / distance_matrix_m 派生值实算仍全部不变。"
+ },
+ "fleet": {
+  "k_robots": 3,
+  "speed_mps": 1.2,
+  "service_time_s": 90.0,
+  "return_to_depot": false,
+  "max_route_time_s": 1800,
+  "k_scenarios": [
+   2,
+   3,
+   4
+  ],
+  "infeasible_k": [
+   2
+  ]
+ },
+ "depots": {
+  "north": {
+   "node": "D001",
+   "campus": "北校园"
+  },
+  "south": {
+   "node": "D001",
+   "campus": "南校园"
+  },
+  "east": {
+   "node": "D001",
+   "campus": "东校园"
+  }
+ },
+ "patrol_points": [
+  {
+   "id": "PP-E01",
+   "campus": "east",
+   "name": "汇才公寓1号楼",
+   "graph_node": "P003",
+   "snap_distance_m": 2.4,
+   "dist_from_depot_m": 463.8,
+   "travel_from_depot_s": 386.5,
+   "tw_early_s": 800,
+   "tw_late_s": 1600
+  },
+  {
+   "id": "PP-E02",
+   "campus": "east",
+   "name": "运动场",
+   "graph_node": "P011",
+   "snap_distance_m": 10.9,
+   "dist_from_depot_m": 518.1,
+   "travel_from_depot_s": 431.8,
+   "tw_early_s": 400,
+   "tw_late_s": 1000
+  },
+  {
+   "id": "PP-E03",
+   "campus": "east",
+   "name": "东教学楼",
+   "graph_node": "P012",
+   "snap_distance_m": 0.2,
+   "dist_from_depot_m": 92.0,
+   "travel_from_depot_s": 76.7,
+   "tw_early_s": 60,
+   "tw_late_s": 400
+  },
+  {
+   "id": "PP-N04",
+   "campus": "north",
+   "name": "学生活动中心",
+   "graph_node": "N205",
+   "snap_distance_m": 2.5,
+   "dist_from_depot_m": 115.9,
+   "travel_from_depot_s": 96.6,
+   "tw_early_s": 60,
+   "tw_late_s": 400
+  },
+  {
+   "id": "PP-N05",
+   "campus": "north",
+   "name": "图书馆",
+   "graph_node": "P013",
+   "snap_distance_m": 0.1,
+   "dist_from_depot_m": 263.4,
+   "travel_from_depot_s": 219.5,
+   "tw_early_s": 700,
+   "tw_late_s": 1100
+  },
+  {
+   "id": "PP-N06",
+   "campus": "north",
+   "name": "校医院",
+   "graph_node": "P014",
+   "snap_distance_m": 1.3,
+   "dist_from_depot_m": 532.0,
+   "travel_from_depot_s": 443.3,
+   "tw_early_s": 1000,
+   "tw_late_s": 1500
+  },
+  {
+   "id": "PP-N07",
+   "campus": "north",
+   "name": "体育馆",
+   "graph_node": "P017",
+   "snap_distance_m": 1.6,
+   "dist_from_depot_m": 201.1,
+   "travel_from_depot_s": 167.6,
+   "tw_early_s": 300,
+   "tw_late_s": 800
+  },
+  {
+   "id": "PP-S08",
+   "campus": "south",
+   "name": "中油大厦",
+   "graph_node": "P001",
+   "snap_distance_m": 2.3,
+   "dist_from_depot_m": 217.1,
+   "travel_from_depot_s": 180.9,
+   "tw_early_s": 300,
+   "tw_late_s": 900
+  },
+  {
+   "id": "PP-S09",
+   "campus": "south",
+   "name": "第三教学楼",
+   "graph_node": "P003",
+   "snap_distance_m": 0.5,
+   "dist_from_depot_m": 63.6,
+   "travel_from_depot_s": 53.0,
+   "tw_early_s": 60,
+   "tw_late_s": 500
+  },
+  {
+   "id": "PP-S10",
+   "campus": "south",
+   "name": "第四教学楼（逸夫楼）",
+   "graph_node": "N033",
+   "snap_distance_m": 0.5,
+   "dist_from_depot_m": 137.8,
+   "travel_from_depot_s": 114.8,
+   "tw_early_s": 700,
+   "tw_late_s": 1400
+  }
+ ],
+ "objective": "minimize_makespan",
+ "distance_matrix_m": {
+  "depot_to_point": {
+   "汇才公寓1号楼": 463.8,
+   "运动场": 518.1,
+   "东教学楼": 92.0,
+   "学生活动中心": 115.9,
+   "图书馆": 263.4,
+   "校医院": 532.0,
+   "体育馆": 201.1,
+   "中油大厦": 217.1,
+   "第三教学楼": 63.6,
+   "第四教学楼（逸夫楼）": 137.8
+  },
+  "point_to_point": {
+   "汇才公寓1号楼|运动场": 499.8,
+   "汇才公寓1号楼|东教学楼": 380.4,
+   "汇才公寓1号楼|学生活动中心": null,
+   "汇才公寓1号楼|图书馆": null,
+   "汇才公寓1号楼|校医院": null,
+   "汇才公寓1号楼|体育馆": null,
+   "汇才公寓1号楼|中油大厦": null,
+   "汇才公寓1号楼|第三教学楼": null,
+   "汇才公寓1号楼|第四教学楼（逸夫楼）": null,
+   "运动场|东教学楼": 503.2,
+   "运动场|学生活动中心": null,
+   "运动场|图书馆": null,
+   "运动场|校医院": null,
+   "运动场|体育馆": null,
+   "运动场|中油大厦": null,
+   "运动场|第三教学楼": null,
+   "运动场|第四教学楼（逸夫楼）": null,
+   "东教学楼|学生活动中心": null,
+   "东教学楼|图书馆": null,
+   "东教学楼|校医院": null,
+   "东教学楼|体育馆": null,
+   "东教学楼|中油大厦": null,
+   "东教学楼|第三教学楼": null,
+   "东教学楼|第四教学楼（逸夫楼）": null,
+   "学生活动中心|图书馆": 235.2,
+   "学生活动中心|校医院": 520.3,
+   "学生活动中心|体育馆": 217.1,
+   "学生活动中心|中油大厦": null,
+   "学生活动中心|第三教学楼": null,
+   "学生活动中心|第四教学楼（逸夫楼）": null,
+   "图书馆|校医院": 316.2,
+   "图书馆|体育馆": 112.9,
+   "图书馆|中油大厦": null,
+   "图书馆|第三教学楼": null,
+   "图书馆|第四教学楼（逸夫楼）": null,
+   "校医院|体育馆": 330.9,
+   "校医院|中油大厦": null,
+   "校医院|第三教学楼": null,
+   "校医院|第四教学楼（逸夫楼）": null,
+   "体育馆|中油大厦": null,
+   "体育馆|第三教学楼": null,
+   "体育馆|第四教学楼（逸夫楼）": null,
+   "中油大厦|第三教学楼": 167.1,
+   "中油大厦|第四教学楼（逸夫楼）": 342.3,
+   "第三教学楼|第四教学楼（逸夫楼）": 188.8
+  }
+ }
+}

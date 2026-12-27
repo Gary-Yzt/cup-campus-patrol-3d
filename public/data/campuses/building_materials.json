@@ -1,0 +1,715 @@
+{
+ "meta": {
+  "tile": 256,
+  "textureMeters": 12.8,
+  "note": "facade 由模板窗格结构 + 截图实测墙色重着色；roofColor 为截图采样中位色",
+  "satBoost": 1.25,
+  "northSampled": {
+   "rms": 20.9,
+   "heightPxPerM": 1.144,
+   "usable": 51,
+   "total": 63
+  },
+  "eastSampled": {
+   "method": "label-pointer patch + category inference",
+   "kinds": {
+    "assigned": 14,
+    "inferred": 5,
+    "screenshot": 5
+   },
+   "total": 24
+  }
+ },
+ "buildings": {
+  "G3D-B022": {
+   "name": "G3D-B022",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#D6D6D0",
+   "facadeTex": "textures/facade_s00.png",
+   "source": "assigned"
+  },
+  "G3D-B024": {
+   "name": "第四教学楼",
+   "roofColor": "#90828A",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot",
+   "wallOverride": true
+  },
+  "G3D-B033": {
+   "name": "声波测井实验室",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#D6D6D0",
+   "facadeTex": "textures/facade_s02.png",
+   "source": "assigned"
+  },
+  "G3D-B037": {
+   "name": "第三教学楼",
+   "roofColor": "#7C7477",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot",
+   "wallOverride": true
+  },
+  "G3D-B045": {
+   "name": "联合纳米岩石物理实验室",
+   "roofColor": "#6C7F55",
+   "wallColor": "#9B9976",
+   "facadeTex": "textures/facade_s04.png",
+   "source": "screenshot"
+  },
+  "G3D-B047": {
+   "name": "体育馆",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#D6D6D0",
+   "facadeTex": "textures/facade_s05.png",
+   "source": "assigned"
+  },
+  "G3D-B049": {
+   "name": "地质楼",
+   "roofColor": "#96986A",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot",
+   "wallOverride": true
+  },
+  "G3D-B058": {
+   "name": "地下停车场出入口",
+   "roofColor": "#7A818E",
+   "wallColor": "#737D90",
+   "facadeTex": "textures/facade_s07.png",
+   "source": "screenshot"
+  },
+  "G3D-B066": {
+   "name": "中油大厦B座",
+   "roofColor": "#727A79",
+   "wallColor": "#C0C5C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B071": {
+   "name": "能源材料微结构实验室",
+   "roofColor": "#98975F",
+   "wallColor": "#85754A",
+   "facadeTex": "textures/facade_s09.png",
+   "source": "screenshot"
+  },
+  "G3D-B073": {
+   "name": "G3D-B073",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#D6D6D0",
+   "facadeTex": "textures/facade_s10.png",
+   "source": "assigned"
+  },
+  "G3D-B075": {
+   "name": "中油大厦A座",
+   "roofColor": "#9E9CA6",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot",
+   "wallOverride": true
+  },
+  "G3D-B092": {
+   "name": "G3D-B092",
+   "roofColor": "#A5A182",
+   "wallColor": "#A09970",
+   "facadeTex": "textures/facade_s12.png",
+   "source": "screenshot"
+  },
+  "G3D-B001": {
+   "name": "G3D-B001",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B002": {
+   "name": "G3D-B002",
+   "roofColor": "#47576E",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B003": {
+   "name": "体育馆",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B005": {
+   "name": "东配电房",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B006": {
+   "name": "G3D-B006",
+   "roofColor": "#354A47",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B008": {
+   "name": "化工楼D座",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B010": {
+   "name": "体育馆",
+   "roofColor": "#5666B2",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B011": {
+   "name": "化工楼C座",
+   "roofColor": "#7C807F",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B012": {
+   "name": "国际交流中心",
+   "roofColor": "#717474",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B013": {
+   "name": "G3D-B013",
+   "roofColor": "#92928A",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B014": {
+   "name": "G3D-B014",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B015": {
+   "name": "理学院B座",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B016": {
+   "name": "G3D-B016",
+   "roofColor": "#616F77",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B018": {
+   "name": "G3D-B018",
+   "roofColor": "#61634C",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B020": {
+   "name": "协同创新中心",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B023": {
+   "name": "青年园公寓3号楼",
+   "roofColor": "#49583C",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B025": {
+   "name": "东门",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B027": {
+   "name": "理学院A座",
+   "roofColor": "#5C6C57",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B028": {
+   "name": "看台",
+   "roofColor": "#36434A",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B029": {
+   "name": "主楼B座",
+   "roofColor": "#A9ADB8",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B030": {
+   "name": "G3D-B030",
+   "roofColor": "#747A70",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B031": {
+   "name": "第二食堂",
+   "roofColor": "#566F58",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B034": {
+   "name": "G3D-B034",
+   "roofColor": "#77755E",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B035": {
+   "name": "化工楼A座",
+   "roofColor": "#999F96",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B036": {
+   "name": "留学生公寓",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B038": {
+   "name": "健身房",
+   "roofColor": "#818580",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B040": {
+   "name": "提高采收率研究院",
+   "roofColor": "#515962",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B041": {
+   "name": "G3D-B041",
+   "roofColor": "#3E4B4D",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B042": {
+   "name": "G3D-B042",
+   "roofColor": "#435259",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B043": {
+   "name": "主楼C座",
+   "roofColor": "#525D4B",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B048": {
+   "name": "青年园公寓4号楼",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B050": {
+   "name": "G3D-B050",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B051": {
+   "name": "教工活动中心",
+   "roofColor": "#717677",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B053": {
+   "name": "青年园公寓1号楼",
+   "roofColor": "#999CA1",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B054": {
+   "name": "工程西楼",
+   "roofColor": "#4F664C",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B055": {
+   "name": "管院公寓北楼",
+   "roofColor": "#505A56",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B056": {
+   "name": "游泳馆",
+   "roofColor": "#7C7967",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B057": {
+   "name": "雕像",
+   "roofColor": "#606F16",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B059": {
+   "name": "校医院平房",
+   "roofColor": "#7B8843",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B060": {
+   "name": "G3D-B060",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B061": {
+   "name": "主楼A座",
+   "roofColor": "#A5ABA8",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B062": {
+   "name": "安全科技楼",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B063": {
+   "name": "管院公寓南楼",
+   "roofColor": "#505A56",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B065": {
+   "name": "G3D-B065",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B068": {
+   "name": "G3D-B068",
+   "roofColor": "#4E918E",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B069": {
+   "name": "G3D-B069",
+   "roofColor": "#837759",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B072": {
+   "name": "青年园公寓2号楼",
+   "roofColor": "#8D937E",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B074": {
+   "name": "翠宫招待所",
+   "roofColor": "#8D8A87",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B076": {
+   "name": "G3D-B076",
+   "roofColor": "#585C56",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B077": {
+   "name": "G3D-B077",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B079": {
+   "name": "第一食堂",
+   "roofColor": "#7F876E",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B080": {
+   "name": "校医院",
+   "roofColor": "#7A896D",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B081": {
+   "name": "图书馆",
+   "roofColor": "#7B8187",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B082": {
+   "name": "禾苑餐厅",
+   "roofColor": "#4C6646",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B083": {
+   "name": "G3D-B083",
+   "roofColor": "#4380A3",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B084": {
+   "name": "青年园公寓5号楼",
+   "roofColor": "#747D7D",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B085": {
+   "name": "化工楼B座",
+   "roofColor": "#777C84",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B086": {
+   "name": "南门",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B088": {
+   "name": "校医院",
+   "roofColor": "#516F52",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B089": {
+   "name": "室外走廊",
+   "roofColor": "#A5A2AE",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B091": {
+   "name": "学生活动中心",
+   "roofColor": "#5F6B5A",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B093": {
+   "name": "工程东楼",
+   "roofColor": "#3C6320",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "LY-B048": {
+   "name": "网球场",
+   "roofColor": "#9A857B",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B004": {
+   "name": "升旗台",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B007": {
+   "name": "汇才学生公寓5号楼",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B009": {
+   "name": "G3D-B009",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B017": {
+   "name": "第五教学楼",
+   "roofColor": "#828580",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B019": {
+   "name": "东教学楼",
+   "roofColor": "#707777",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "inferred"
+  },
+  "G3D-B021": {
+   "name": "G3D-B021",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B026": {
+   "name": "教学实验中心",
+   "roofColor": "#5F6A6F",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B032": {
+   "name": "汇才学生公寓4号楼",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B039": {
+   "name": "保安亭",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B044": {
+   "name": "第三食堂",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B046": {
+   "name": "汇才学生公寓7号楼",
+   "roofColor": "#695D57",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B052": {
+   "name": "汇才学生公寓3号楼",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B064": {
+   "name": "G3D-B064",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B067": {
+   "name": "石亿年华超市",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B070": {
+   "name": "汇才学生公寓2号楼",
+   "roofColor": "#57534B",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "screenshot"
+  },
+  "G3D-B078": {
+   "name": "汇才学生公寓6号楼",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "manual"
+  },
+  "G3D-B087": {
+   "name": "配电室",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B090": {
+   "name": "汇才学生公寓1号楼",
+   "roofColor": "#695D57",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "inferred"
+  },
+  "G3D-B094": {
+   "name": "快递",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "G3D-B095": {
+   "name": "G3D-B095",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "LY-B039": {
+   "name": "篮球场",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  },
+  "LY-B043": {
+   "name": "运动场",
+   "roofColor": "#C6C6C0",
+   "wallColor": "#C2C6C7",
+   "facadeTex": "textures/facade_s08.png",
+   "source": "assigned"
+  }
+ }
+}

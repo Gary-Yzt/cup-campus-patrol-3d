@@ -1,0 +1,1052 @@
+{
+ "matched": [
+  {
+   "name": "留学生公寓",
+   "campus": "north",
+   "dist_m": 30.0,
+   "layout_height": 18.0,
+   "geo_height": 20.0,
+   "layout_levels": 6,
+   "geo_levels": 5
+  },
+  {
+   "name": "学生活动中心",
+   "campus": "north",
+   "dist_m": 28.0,
+   "layout_height": 9.0,
+   "geo_height": 16.0,
+   "layout_levels": 3,
+   "geo_levels": 4
+  },
+  {
+   "name": "国际交流中心",
+   "campus": "north",
+   "dist_m": 24.2,
+   "layout_height": 12.0,
+   "geo_height": 20.0,
+   "layout_levels": 4,
+   "geo_levels": 5
+  },
+  {
+   "name": "主楼B座",
+   "campus": "north",
+   "dist_m": 22.1,
+   "layout_height": 18.0,
+   "geo_height": 48.0,
+   "layout_levels": 6,
+   "geo_levels": 15
+  },
+  {
+   "name": "游泳馆",
+   "campus": "north",
+   "dist_m": 21.3,
+   "layout_height": 3.0,
+   "geo_height": 4.0,
+   "layout_levels": 1,
+   "geo_levels": 1
+  },
+  {
+   "name": "第三教学楼",
+   "campus": "south",
+   "dist_m": 16.9,
+   "layout_height": 36.0,
+   "geo_height": 32.0,
+   "layout_levels": 12,
+   "geo_levels": 9
+  },
+  {
+   "name": "协同创新中心",
+   "campus": "north",
+   "dist_m": 16.5,
+   "layout_height": 15.0,
+   "geo_height": 16.0,
+   "layout_levels": 5,
+   "geo_levels": 4
+  },
+  {
+   "name": "东教学楼",
+   "campus": "east",
+   "dist_m": 15.6,
+   "layout_height": 30.0,
+   "geo_height": 44.0,
+   "layout_levels": 10,
+   "geo_levels": 11
+  },
+  {
+   "name": "校医院",
+   "campus": "north",
+   "dist_m": 11.7,
+   "layout_height": 9.0,
+   "geo_height": 4.0,
+   "layout_levels": 3,
+   "geo_levels": 1
+  },
+  {
+   "name": "化工楼A座",
+   "campus": "north",
+   "dist_m": 10.3,
+   "layout_height": 15.0,
+   "geo_height": 28.0,
+   "layout_levels": 5,
+   "geo_levels": 7
+  },
+  {
+   "name": "体育馆",
+   "campus": "north",
+   "dist_m": 10.0,
+   "layout_height": 6.0,
+   "geo_height": 8.0,
+   "layout_levels": 2,
+   "geo_levels": 2
+  },
+  {
+   "name": "第三食堂",
+   "campus": "east",
+   "dist_m": 8.3,
+   "layout_height": 12.0,
+   "geo_height": 12.0,
+   "layout_levels": 4,
+   "geo_levels": 3
+  },
+  {
+   "name": "图书馆",
+   "campus": "north",
+   "dist_m": 7.1,
+   "layout_height": 18.0,
+   "geo_height": 16.0,
+   "layout_levels": 6,
+   "geo_levels": null
+  },
+  {
+   "name": "第五教学楼",
+   "campus": "east",
+   "dist_m": 3.3,
+   "layout_height": 6.0,
+   "geo_height": 12.0,
+   "layout_levels": 2,
+   "geo_levels": 2
+  },
+  {
+   "name": "教学实验中心",
+   "campus": "east",
+   "dist_m": 0.3,
+   "layout_height": 15.0,
+   "geo_height": 24.0,
+   "layout_levels": 5,
+   "geo_levels": 6
+  }
+ ],
+ "moved": [
+  {
+   "name": "体育馆",
+   "campus": "north",
+   "dist_m": 54.0,
+   "layout_height": 6.0,
+   "geo_height": 4.0,
+   "layout_levels": 2,
+   "geo_levels": 1
+  },
+  {
+   "name": "第二食堂",
+   "campus": "north",
+   "dist_m": 48.6,
+   "layout_height": 6.0,
+   "geo_height": 8.0,
+   "layout_levels": 2,
+   "geo_levels": 2
+  },
+  {
+   "name": "体育馆",
+   "campus": "south",
+   "dist_m": 354.7,
+   "layout_height": 6.0,
+   "geo_height": 4.0,
+   "layout_levels": 2,
+   "geo_levels": 1
+  },
+  {
+   "name": "地质楼",
+   "campus": "south",
+   "dist_m": 117.0,
+   "layout_height": 15.0,
+   "geo_height": 44.0,
+   "layout_levels": 5,
+   "geo_levels": 11
+  },
+  {
+   "name": "管院公寓北楼",
+   "campus": "north",
+   "dist_m": 56.9,
+   "layout_height": 18.0,
+   "geo_height": 24.0,
+   "layout_levels": 6,
+   "geo_levels": 6
+  },
+  {
+   "name": "主楼A座",
+   "campus": "north",
+   "dist_m": 83.7,
+   "layout_height": 18.0,
+   "geo_height": 60.0,
+   "layout_levels": 6,
+   "geo_levels": 15
+  },
+  {
+   "name": "管院公寓南楼",
+   "campus": "north",
+   "dist_m": 55.3,
+   "layout_height": 18.0,
+   "geo_height": 24.0,
+   "layout_levels": 6,
+   "geo_levels": 6
+  },
+  {
+   "name": "第一食堂",
+   "campus": "north",
+   "dist_m": 140.5,
+   "layout_height": 6.0,
+   "geo_height": 20.0,
+   "layout_levels": 2,
+   "geo_levels": 5
+  },
+  {
+   "name": "禾苑餐厅",
+   "campus": "north",
+   "dist_m": 58.1,
+   "layout_height": 6.0,
+   "geo_height": 8.0,
+   "layout_levels": 2,
+   "geo_levels": 2
+  },
+  {
+   "name": "化工楼B座",
+   "campus": "north",
+   "dist_m": 67.3,
+   "layout_height": 15.0,
+   "geo_height": 16.0,
+   "layout_levels": 5,
+   "geo_levels": 4
+  },
+  {
+   "name": "校医院",
+   "campus": "north",
+   "dist_m": 42.4,
+   "layout_height": 9.0,
+   "geo_height": 16.0,
+   "layout_levels": 3,
+   "geo_levels": 4
+  }
+ ],
+ "only_layout": [
+  {
+   "name": "音乐厅",
+   "campus": "east",
+   "centroid": [
+    321.2,
+    134.4
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "汇才公寓1号楼",
+   "campus": "east",
+   "centroid": [
+    283.4,
+    -75.7
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "汇才公寓2号楼",
+   "campus": "east",
+   "centroid": [
+    366.4,
+    -82.8
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "汇才公寓3号楼",
+   "campus": "east",
+   "centroid": [
+    283.4,
+    -27.6
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "汇才公寓4号楼",
+   "campus": "east",
+   "centroid": [
+    367.7,
+    -32.5
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "汇才公寓5号楼",
+   "campus": "east",
+   "centroid": [
+    285.3,
+    22.3
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "汇才公寓6号楼",
+   "campus": "east",
+   "centroid": [
+    370.2,
+    17.3
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "汇才公寓7号楼",
+   "campus": "east",
+   "centroid": [
+    157.6,
+    235.9
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "快递服务中心",
+   "campus": "east",
+   "centroid": [
+    302.3,
+    237.0
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "物美超市",
+   "campus": "east",
+   "centroid": [
+    63.2,
+    166.3
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "篮球场",
+   "campus": "east",
+   "centroid": [
+    485.3,
+    194.6
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "运动场",
+   "campus": "east",
+   "centroid": [
+    569.6,
+    24.8
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "教职工活动中心",
+   "campus": "north",
+   "centroid": [
+    -193.6,
+    -388.0
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "学子餐厅",
+   "campus": "north",
+   "centroid": [
+    -459.9,
+    -438.4
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "油苑餐厅",
+   "campus": "north",
+   "centroid": [
+    -272.5,
+    -220.0
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "青年园公寓",
+   "campus": "north",
+   "centroid": [
+    -366.2,
+    -148.6
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "青年园公寓二区",
+   "campus": "north",
+   "centroid": [
+    -193.6,
+    -148.6
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "翠宫",
+   "campus": "north",
+   "centroid": [
+    -455.0,
+    -312.4
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "健身馆",
+   "campus": "north",
+   "centroid": [
+    -349.7,
+    -174.5
+   ],
+   "source": "osm-leisure"
+  },
+  {
+   "name": "网球场",
+   "campus": "north",
+   "centroid": [
+    -469.5,
+    -278.8
+   ],
+   "source": "osm-leisure"
+  },
+  {
+   "name": "足球场",
+   "campus": "north",
+   "centroid": [
+    -449.7,
+    -185.1
+   ],
+   "source": "osm-leisure"
+  },
+  {
+   "name": "工程楼A座",
+   "campus": "north",
+   "centroid": [
+    -90.1,
+    -350.2
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "工程楼B座",
+   "campus": "north",
+   "centroid": [
+    -124.6,
+    -291.4
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "理学楼A座",
+   "campus": "north",
+   "centroid": [
+    -336.6,
+    -480.4
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "理学楼B座",
+   "campus": "north",
+   "centroid": [
+    -336.6,
+    -438.4
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "第二教学楼",
+   "campus": "north",
+   "centroid": [
+    -223.2,
+    -438.4
+   ],
+   "source": "official-map"
+  },
+  {
+   "name": "中油大厦",
+   "campus": "south",
+   "centroid": [
+    -465.6,
+    -3.9
+   ],
+   "source": "osm"
+  },
+  {
+   "name": "第四教学楼（逸夫楼）",
+   "campus": "south",
+   "centroid": [
+    -232.9,
+    -32.2
+   ],
+   "source": "osm"
+  }
+ ],
+ "only_geojson": [
+  {
+   "name": "升旗台",
+   "campus": "east",
+   "centroid": [
+    217.09,
+    216.04
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "东配电房",
+   "campus": "north",
+   "centroid": [
+    -153.04,
+    -348.25
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "汇才学生公寓5号楼",
+   "campus": "east",
+   "centroid": [
+    282.37,
+    23.44
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "化工楼D座",
+   "campus": "north",
+   "centroid": [
+    -171.23,
+    -498.93
+   ],
+   "height": 12.0
+  },
+  {
+   "name": "化工楼C座",
+   "campus": "north",
+   "centroid": [
+    -143.89,
+    -436.94
+   ],
+   "height": 16.0
+  },
+  {
+   "name": "理学院B座",
+   "campus": "north",
+   "centroid": [
+    -355.23,
+    -396.46
+   ],
+   "height": 12.0
+  },
+  {
+   "name": "青年园公寓3号楼",
+   "campus": "north",
+   "centroid": [
+    -335.53,
+    -101.75
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "第四教学楼",
+   "campus": "south",
+   "centroid": [
+    -234.76,
+    -32.72
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "东门",
+   "campus": "north",
+   "centroid": [
+    -23.99,
+    -235.16
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "理学院A座",
+   "campus": "north",
+   "centroid": [
+    -340.62,
+    -462.53
+   ],
+   "height": 16.0
+  },
+  {
+   "name": "看台",
+   "campus": "north",
+   "centroid": [
+    -496.61,
+    -169.86
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "汇才学生公寓4号楼",
+   "campus": "east",
+   "centroid": [
+    371.63,
+    -28.32
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "声波测井实验室",
+   "campus": "south",
+   "centroid": [
+    -200.58,
+    63.28
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "健身房",
+   "campus": "north",
+   "centroid": [
+    -344.33,
+    -180.25
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "保安亭",
+   "campus": "east",
+   "centroid": [
+    26.93,
+    65.69
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "提高采收率研究院",
+   "campus": "north",
+   "centroid": [
+    -74.92,
+    -408.42
+   ],
+   "height": 16.0
+  },
+  {
+   "name": "主楼C座",
+   "campus": "north",
+   "centroid": [
+    -54.88,
+    -146.51
+   ],
+   "height": 16.0
+  },
+  {
+   "name": "联合纳米岩石物理实验室",
+   "campus": "south",
+   "centroid": [
+    -263.35,
+    64.71
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "汇才学生公寓7号楼",
+   "campus": "east",
+   "centroid": [
+    155.71,
+    237.37
+   ],
+   "height": 20.0
+  },
+  {
+   "name": "青年园公寓4号楼",
+   "campus": "north",
+   "centroid": [
+    -364.01,
+    -115.78
+   ],
+   "height": 16.0
+  },
+  {
+   "name": "教工活动中心",
+   "campus": "north",
+   "centroid": [
+    -125.88,
+    -397.41
+   ],
+   "height": 8.0
+  },
+  {
+   "name": "汇才学生公寓3号楼",
+   "campus": "east",
+   "centroid": [
+    278.39,
+    -24.42
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "青年园公寓1号楼",
+   "campus": "north",
+   "centroid": [
+    -185.77,
+    -150.25
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "工程西楼",
+   "campus": "north",
+   "centroid": [
+    -105.92,
+    -280.9
+   ],
+   "height": 16.0
+  },
+  {
+   "name": "雕像",
+   "campus": "north",
+   "centroid": [
+    -267.42,
+    -168.07
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "地下停车场出入口",
+   "campus": "south",
+   "centroid": [
+    -194.06,
+    -32.18
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "校医院平房",
+   "campus": "north",
+   "centroid": [
+    -396.23,
+    -490.9
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "安全科技楼",
+   "campus": "north",
+   "centroid": [
+    -205.4,
+    -453.59
+   ],
+   "height": 16.0
+  },
+  {
+   "name": "中油大厦B座",
+   "campus": "south",
+   "centroid": [
+    -462.81,
+    40.51
+   ],
+   "height": 40.0
+  },
+  {
+   "name": "石亿年华超市",
+   "campus": "east",
+   "centroid": [
+    148.52,
+    76.76
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "汇才学生公寓2号楼",
+   "campus": "east",
+   "centroid": [
+    366.46,
+    -82.67
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "能源材料微结构实验室",
+   "campus": "south",
+   "centroid": [
+    -292.76,
+    2.92
+   ],
+   "height": 8.0
+  },
+  {
+   "name": "青年园公寓2号楼",
+   "campus": "north",
+   "centroid": [
+    -207.83,
+    -103.15
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "翠宫招待所",
+   "campus": "north",
+   "centroid": [
+    -452.66,
+    -343.09
+   ],
+   "height": 20.0
+  },
+  {
+   "name": "中油大厦A座",
+   "campus": "south",
+   "centroid": [
+    -461.21,
+    -7.84
+   ],
+   "height": 44.0
+  },
+  {
+   "name": "汇才学生公寓6号楼",
+   "campus": "east",
+   "centroid": [
+    373.77,
+    18.83
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "青年园公寓5号楼",
+   "campus": "north",
+   "centroid": [
+    -349.42,
+    -147.99
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "南门",
+   "campus": "north",
+   "centroid": [
+    -261.57,
+    -83.65
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "配电室",
+   "campus": "east",
+   "centroid": [
+    133.05,
+    109.59
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "室外走廊",
+   "campus": "north",
+   "centroid": [
+    -473.23,
+    -341.42
+   ],
+   "height": 4.0
+  },
+  {
+   "name": "汇才学生公寓1号楼",
+   "campus": "east",
+   "centroid": [
+    283.44,
+    -75.73
+   ],
+   "height": 24.0
+  },
+  {
+   "name": "工程东楼",
+   "campus": "north",
+   "centroid": [
+    -53.52,
+    -319.13
+   ],
+   "height": 16.0
+  },
+  {
+   "name": "快递",
+   "campus": "east",
+   "centroid": [
+    213.26,
+    -80.05
+   ],
+   "height": 4.0
+  }
+ ],
+ "patrol_display": [
+  {
+   "name": "汇才公寓1号楼",
+   "campus": "east",
+   "geo_building": "汇才学生公寓1号楼",
+   "geo_id": "G3D-B090",
+   "display": [
+    283.44,
+    -75.73
+   ],
+   "layout": [
+    283.4,
+    -75.7
+   ],
+   "offset_m": 0.1,
+   "height": 24.0
+  },
+  {
+   "name": "运动场",
+   "campus": "east",
+   "geo_building": null,
+   "display": [
+    569.6,
+    24.8
+   ],
+   "layout": [
+    569.6,
+    24.8
+   ],
+   "offset_m": 0.0,
+   "height": null
+  },
+  {
+   "name": "东教学楼",
+   "campus": "east",
+   "geo_building": "东教学楼",
+   "geo_id": "G3D-B019",
+   "display": [
+    215.01,
+    148.35
+   ],
+   "layout": [
+    218.0,
+    133.0
+   ],
+   "offset_m": 15.6,
+   "height": 44.0
+  },
+  {
+   "name": "学生活动中心",
+   "campus": "north",
+   "geo_building": "学生活动中心",
+   "geo_id": "G3D-B091",
+   "display": [
+    -177.29,
+    -191.98
+   ],
+   "layout": [
+    -203.5,
+    -182.2
+   ],
+   "offset_m": 28.0,
+   "height": 16.0
+  },
+  {
+   "name": "图书馆",
+   "campus": "north",
+   "geo_building": "图书馆",
+   "geo_id": "G3D-B081",
+   "display": [
+    -271.15,
+    -357.15
+   ],
+   "layout": [
+    -272.5,
+    -350.2
+   ],
+   "offset_m": 7.1,
+   "height": 16.0
+  },
+  {
+   "name": "校医院",
+   "campus": "north",
+   "geo_building": "校医院",
+   "geo_id": "G3D-B080",
+   "display": [
+    -465.44,
+    -469.49
+   ],
+   "layout": [
+    -469.7,
+    -480.4
+   ],
+   "offset_m": 11.7,
+   "height": 4.0
+  },
+  {
+   "name": "体育馆",
+   "campus": "north",
+   "geo_building": "体育馆",
+   "geo_id": "G3D-B010",
+   "display": [
+    -362.02,
+    -248.53
+   ],
+   "layout": [
+    -353.6,
+    -243.1
+   ],
+   "offset_m": 10.0,
+   "height": 8.0
+  },
+  {
+   "name": "中油大厦",
+   "campus": "south",
+   "geo_building": "中油大厦A座",
+   "geo_id": "G3D-B075",
+   "display": [
+    -461.21,
+    -7.84
+   ],
+   "layout": [
+    -465.6,
+    -3.9
+   ],
+   "offset_m": 5.9,
+   "height": 44.0
+  },
+  {
+   "name": "第三教学楼",
+   "campus": "south",
+   "geo_building": "第三教学楼",
+   "geo_id": "G3D-B037",
+   "display": [
+    -382.14,
+    5.28
+   ],
+   "layout": [
+    -365.3,
+    6.1
+   ],
+   "offset_m": 16.9,
+   "height": 32.0
+  },
+  {
+   "name": "第四教学楼（逸夫楼）",
+   "campus": "south",
+   "geo_building": "第四教学楼",
+   "geo_id": "G3D-B024",
+   "display": [
+    -234.76,
+    -32.72
+   ],
+   "layout": [
+    -232.9,
+    -32.2
+   ],
+   "offset_m": 1.9,
+   "height": 24.0
+  }
+ ],
+ "summary": {
+  "matched": 15,
+  "moved": 11,
+  "only_layout": 28,
+  "only_geojson": 43,
+  "out_of_boundary_polygons": 0,
+  "out_of_campus_bbox_polygons": 94
+ }
+}
